@@ -19,7 +19,7 @@
 * * Giant Zombie
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
 * * Mimic
-* * Nether Golem
+* * [Nether Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/Nether-Golem)
 * * Ogre
 * * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
 * * [Giant Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Rat)
