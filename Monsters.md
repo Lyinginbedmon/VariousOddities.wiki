@@ -1,0 +1,1 @@
+Monsters are creatures that typically spawn in darkened areas and are usually hostile to the player on sight.
