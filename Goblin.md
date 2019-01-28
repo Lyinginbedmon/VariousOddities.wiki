@@ -14,7 +14,7 @@ By default, goblins will spawn in roofed forests. If Biomes O' Plenty is install
 ## **Breeding**
 Goblins rarely breed independently, taking an average of 50 minutes between matings to be ready to breed again naturally. This is because their refractory period is only 200 seconds, but they only decrement it once every 15 seconds.
 
-However, their breeding is greatly accelerated by nearby violence in which they are involved, to a range of 10 blocks. If another goblin is slain by any means in this area, their refractory period is reduced by 50 seconds. If instead any goblin slays a creature, the refractory period is reduced by 25 seconds, or a full 200 seconds if the creature slain was a player. This means they tend to reproduce faster after unsuccessful attacks on their population, replenishing and even growing their numbers.
+However, their breeding is greatly accelerated by nearby violence in which any goblin is involved, to a range of 10 blocks. If another goblin is slain by any means in this area, their refractory period is reduced by 50 seconds. If instead any goblin slays a creature, the refractory period is reduced by 25 seconds, or a full 200 seconds if the creature slain was a player. This means they tend to reproduce faster after unsuccessful attacks on their population, replenishing and even growing their numbers.
 
 When breeding, goblins will seek out a dark enclosed area to spawn their vulnerable young. Baby goblins are much quieter and do not move very much, in order to avoid being killed before adulthood. A given goblin will always try to return to the same location to spawn, but they do not share spawning locations between them.
 
