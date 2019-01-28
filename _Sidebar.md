@@ -29,7 +29,7 @@
 * * Uberwidren
 * * Zombie Kobold
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
-* * Giant Crab
+* * [Giant Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Crab)
 
 **Gameplay**
 * Alchemy
