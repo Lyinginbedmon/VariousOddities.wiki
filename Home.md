@@ -1,3 +1,3 @@
 Various Oddities is a _Minecraft_ mod intended to diversify and intensify the mobs encountered in the wild, as well as to provide a basis for the development of adventure maps using interesting-looking creatures that are still relatively close to vanilla modelling styles.
 
-Many of these creatures behave in unusual ways and are considerably more dangerous combatants, but also carry some worthwhile loot.
+Many of these creatures behave in unusual ways and are considerably more dangerous combatants, but also carry some worthwhile loot. With few exceptions, they are drawn from classical fantasy races and creatures, with especial preference to _Dungeons & Dragons_ (because Lying is a massive nerd).
