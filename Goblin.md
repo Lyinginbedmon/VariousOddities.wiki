@@ -12,7 +12,7 @@ Goblins are short greenish creatures of extremely horrid temperament, with a lon
 By default, goblins will spawn in roofed forests. If Biomes O' Plenty is installed, they can also be found in bamboo forests, bayous, land of lakes, and redwood forests.
 
 ## **Breeding**
-Goblins rarely breed independently, taking an average of 50 minutes between matings to be ready to breed again naturally. This is because their refractory period is only 200 seconds, but they only decrement it once every 15 seconds.
+Goblins rarely breed independently, taking an average of 50 minutes between matings to be ready to breed again naturally. This is because their refractory period is only 200 seconds in total, but they only decrement it naturally once every 15 seconds.
 
 However, their breeding is greatly accelerated by nearby violence in which any goblin is involved, to a range of 10 blocks. If another goblin is slain by any means in this area, their refractory period is reduced by 50 seconds. If instead any goblin slays a creature, the refractory period is reduced by 25 seconds, or a full 200 seconds if the creature slain was a player. This means they tend to reproduce faster after unsuccessful attacks on their population, replenishing and even growing their numbers.
 
