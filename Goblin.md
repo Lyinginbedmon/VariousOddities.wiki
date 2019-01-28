@@ -28,5 +28,7 @@ Goblins for the most part behave like many other mobs when idle, but they have a
 
 1 in 100 goblins is a Shaman. This currently has little distinction from regular goblins, but makes them more likely to be followed closely by worgs.
 
+When engaging enemies, goblins will direct uninvolved goblins nearby to attack the same target. This allows them to spread their damage across a group of enemies instead of focusing on one at a time.
+
 ## **Optional Behaviour**
 All goblin attacking is optional, which includes their attacking things that hurt them, as well as players and kobolds.
