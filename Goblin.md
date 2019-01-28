@@ -16,7 +16,7 @@ Goblins rarely breed independently, taking an average of 50 minutes between mati
 
 However, their breeding is greatly accelerated by nearby violence in which any goblin is involved, to a range of 10 blocks. If another goblin is slain by any means in this area, their refractory period is reduced by 50 seconds. If instead any goblin slays a creature, the refractory period is reduced by 25 seconds, or a full 200 seconds if the creature slain was a player. This means they tend to reproduce faster after unsuccessful attacks on their population, replenishing and even growing their numbers.
 
-When breeding, goblins will seek out a dark enclosed area to spawn their vulnerable young. Baby goblins are much quieter and do not move very much, in order to avoid being killed before adulthood. A given goblin will always try to return to the same location to spawn, but they do not share spawning locations between them.
+When breeding, goblins will seek out a dark enclosed area to spawn their vulnerable young. Baby goblins are much quieter and do not move very much, in order to avoid being killed before adulthood. A given goblin will always try to return to the same location to spawn if possible, but they do not share spawning locations between them.
 
 # **Drops**
 In addition to the standard drops according to their challenge rating, goblins will drop between 0-2 goblin ears when killed.
