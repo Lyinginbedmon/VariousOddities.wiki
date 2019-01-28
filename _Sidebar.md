@@ -36,6 +36,7 @@
 * Items
 * Magic
 * Mob types
+* Status effects
 
 **Misc**
 * Challenge Rating
