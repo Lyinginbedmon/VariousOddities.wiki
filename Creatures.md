@@ -1,0 +1,1 @@
+Creatures may be hostile to the player, but more commonly are simply passive or uninterested. Most animals fall into this category.
