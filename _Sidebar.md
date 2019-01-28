@@ -22,7 +22,7 @@
 * * Nether Golem
 * * Ogre
 * * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
-* * Giant Rat
+* * [Giant Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Rat)
 * * Scorpion
 * * Giant Scorpion
 * * Troll
