@@ -39,5 +39,5 @@
 * Status effects
 
 **Misc**
-* Challenge Rating
+* [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
 * The Config
