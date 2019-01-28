@@ -1,8 +1,38 @@
-The Oddities
+**The Oddities**
 * [Ambient mobs](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ambient)
+* * Monkey
+* * Raven
 * [Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creatures)
+* * Giant
+* * Gryphon
+* * Kobold
+* * Pegasus
+* * The Lim
+* * Winged Donkey
+* * Worg
+* * Warg
 * [Monsters](https://github.com/Lyinginbedmon/VariousOddities/wiki/Monsters)
+* * Bulette
+* * Disembodied Head
+* * End Golem
+* * Floating Skull
+* * Giant Zombie
+* * Goblin
+* * Mimic
+* * Nether Golem
+* * Ogre
+* * Rat
+* * Giant Rat
+* * Scorpion
+* * Giant Scorpion
+* * Troll
+* * Uberwidren
+* * Zombie Kobold
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
+* * Giant Crab
 
-Gameplay
+**Gameplay**
+* Alchemy
+* Items
+* Magic
 * Mob types
