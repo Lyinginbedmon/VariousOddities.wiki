@@ -1,4 +1,4 @@
-Various Oddities is developed by Tim "Lyinginbedmon" Maughan.
+Various Oddities is developed by Tim "[Lyinginbedmon](twitter.com/lyinginbedmon)" Maughan.
 
 It is distributed [via CurseForge](https://minecraft.curseforge.com/projects/various-oddities) and is openly permitted to be included in any and all modpacks with proper attribution where possible.
 
