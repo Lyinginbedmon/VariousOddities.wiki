@@ -7,4 +7,4 @@ A player with no equipment is considered to be CR 0, whereas a player in full un
 # Loot
 All challenge ratings have an associated loot table included as part of the drops of mobs with a listed CR, which is activated when the creature is slain by a player and is not affected by the Looting enchantment. The higher the rating, the greater the chance for powerful and rare loot to be dropped.
 
-Challenge rating loot frequently includes coins, miscellaneous items, and magical equipment.
+Challenge rating loot frequently includes coins, miscellaneous items, potions, and magical equipment.
