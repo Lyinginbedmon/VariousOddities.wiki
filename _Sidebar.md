@@ -21,7 +21,7 @@
 * * Mimic
 * * Nether Golem
 * * Ogre
-* * Rat
+* * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
 * * Giant Rat
 * * Scorpion
 * * Giant Scorpion
