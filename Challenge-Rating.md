@@ -4,4 +4,4 @@ Because armour is factored into the calculation, a given creature's attack damag
 
 A player with no equipment is considered to be CR 0, whereas a player in full unenchanted diamond equipment is CR 2. As the baseline for the calculations, a player in iron equipment is CR 1.
 
-All challenge ratings also have an associated loot table included as part of their drops, which is activated when the creature is slain by a player and is not affected by the Looting enchantment. The higher the rating, the greater the chance for powerful and rare loot to be dropped.
+All challenge ratings also have an associated loot table included as part of the drops of mobs with a listed CR, which is activated when the creature is slain by a player and is not affected by the Looting enchantment. The higher the rating, the greater the chance for powerful and rare loot to be dropped.
