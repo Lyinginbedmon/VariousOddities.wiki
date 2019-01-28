@@ -5,7 +5,7 @@
 * [Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creatures)
 * * Giant
 * * Gryphon
-* * Kobold
+* * [Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Kobold)
 * * Pegasus
 * * The Lim
 * * Winged Donkey
