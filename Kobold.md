@@ -4,6 +4,8 @@ Kobolds are benign reptilian creatures slightly shorter in stature than a player
 * Health 20
 * Armor 3
 * Damage 3
+* Size 0.6 blocks wide by 1.6 blocks tall
+* ID varodd:kobold
 * CR 1/4
 
 # **Spawning**
