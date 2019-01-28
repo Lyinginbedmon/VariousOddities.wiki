@@ -17,7 +17,7 @@
 * * End Golem
 * * Floating Skull
 * * Giant Zombie
-* * Goblin
+* * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
 * * Mimic
 * * Nether Golem
 * * Ogre
