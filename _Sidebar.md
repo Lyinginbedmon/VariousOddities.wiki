@@ -36,3 +36,7 @@
 * Items
 * Magic
 * Mob types
+
+**Misc**
+* Challenge Rating
+* The Config
