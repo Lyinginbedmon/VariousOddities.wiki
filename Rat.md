@@ -19,7 +19,7 @@ Rats will occasionally stand up on their hind legs, though this serves only to m
 
 Rats are most commonly a nuisance mob as they will gnaw on most crops, melon blocks, pumpkins, hay bales, and cakes, as well as any sufficiently-vulnerable wooden blocks. In most cases, doing so will also provide them with a temporary Regeneration buff.
 
-Small rats will follow and crowd around Giant Rats of the same breed.
+Small rats will follow and crowd around Giant Rats of the same breed. Plague rats, identified by their green eyes, can inflict a Poison effect in melee attacks.
 
 ## **Optional Behaviour**
 Rat gnawing behaviour is affected by the mobGriefing gamerule and can be disabled in the config. This option also affects their retaliatory attacks and hostility to players.
