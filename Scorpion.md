@@ -19,7 +19,9 @@ Some scorpions spawn with a cluster of babies writhing about on their backs and 
 Scorpions do not currently have any drops.
 
 # **Behaviour**
-Scorpions only attack in retaliation to being attacked. In addition to their melee damage, the stings of red scorpions can poison victims, whilst the fearsome black scorpions will apply Wither to them. Both of these effects persists for 14 seconds.
+Scorpions only attack in retaliation to being attacked.
+
+In addition to their melee damage, the stings of red scorpions can poison victims, whilst the fearsome black scorpions will apply Wither to them. Both of these effects persists for 14 seconds.
 
 ## **Optional Behaviour**
 The retaliatory attacks of scorpions is controlled by their optional AI.
