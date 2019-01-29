@@ -60,7 +60,7 @@ Specific players can be manipulated according to gameplay and roleplay preferenc
 * **Enderdragon** - OUTSIDER DRAGON
 * **Enderman** - OUTSIDER
 * **Evoker** - ILLAGER HUMANOID
-* **Ghast** - EVIL PLANT
+* **Ghast** - EVIL
 * **Guardian** - AQUATIC BEAST
 * **Husk** - FIRE UNDEAD HUMANOID
 * **Illusionist** - ILLAGER HUMANOID
