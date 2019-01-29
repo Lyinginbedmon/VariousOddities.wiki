@@ -35,7 +35,7 @@
 * Alchemy
 * Items
 * Magic
-* Mob types
+* [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
 * Status effects
 
 **Misc**
