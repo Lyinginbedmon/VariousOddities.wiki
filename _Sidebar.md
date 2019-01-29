@@ -27,7 +27,7 @@
 * * Giant Scorpion
 * * Troll
 * * Uberwidren
-* * Zombie Kobold
+* * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
 * * [Giant Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Crab)
 
