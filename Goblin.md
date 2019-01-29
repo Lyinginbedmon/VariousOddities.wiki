@@ -1,6 +1,7 @@
 Goblins are short greenish creatures of extremely horrid temperament, with a long-standing mutual hatred of kobolds.
 
 # **Statistics**
+* Types HUMANOID
 * Health 20
 * Armor 2
 * Damage 4
