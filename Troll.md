@@ -1,6 +1,7 @@
 Trolls are a form of lesser giant with a potent healing factor.
 
 # **Statistics**
+* Types GIANT
 * Health 100
 * Armor 6
 * Damage 9
