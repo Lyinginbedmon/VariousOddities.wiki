@@ -1,4 +1,4 @@
-The mob types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit.
+The mob types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed in the Adventurer's Journal after gleaning them either through inspection with a Magnifying Glass or through combat.
 
 # The Types
 Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled in the config).
@@ -53,3 +53,35 @@ The types of different mobs can be manipulated by adding/removing their namespac
 Specific players can be manipulated according to gameplay and roleplay preferences in the same way by adding their case-sensitive username to the appropriate type entries in varodd_groups, under "player groups". As an example, here "Lyinginbedmon" is classed as HOLY FEY by default.
 
 # Default types of vanilla mobs
+* **Blaze** - FIRE GOLEM
+* **Cave Spider** - ARTHROPOD
+* **Creeper** - EVIL PLANT
+* **Elder Guardian** - AQUATIC BEAST
+* **Enderdragon** - OUTSIDER DRAGON
+* **Enderman** - OUTSIDER
+* **Evoker** - ILLAGER HUMANOID
+* **Ghast** - EVIL PLANT
+* **Guardian** - AQUATIC BEAST
+* **Husk** - FIRE UNDEAD HUMANOID
+* **Illusionist** - ILLAGER HUMANOID
+* **Iron Golem** - GOLEM
+* **Magma Cube** - EVIL SLIME
+* **Shulker** - GOLEM
+* **Silverfish** - ARTHROPOD VERMIN
+* **Skeleton** - UNDEAD
+* **Skeleton Horse** - UNDEAD
+* **Slime** - SLIME
+* **Snow Golem** - COLD GOLEM
+* **Spider** - ARTHROPOD
+* **Squid** - AQUATIC
+* **Stray** - COLD UNDEAD
+* **Vex** - FEY
+* **Villager** - HUMANOID
+* **Vindicator** - ILLAGER HUMANOID
+* **With** - HUMANOID
+* **Wither** - EVIL UNDEAD
+* **Wither Skeleton** - UNDEAD
+* **Zombie** - UNDEAD HUMANOID
+* **Zombie Horse** - UNDEAD
+* **Zombie Pigman** - UNDEAD HUMANOID
+* **Zombie Villager** - UNDEAD HUMANOID
