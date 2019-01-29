@@ -9,7 +9,7 @@ Trolls are a form of lesser giant with a potent healing factor.
 * CR 5
 
 # **Spawning**
-By default, trolls will spawn in forest, birch forest, and taiga biomes. If Biomes O' Plenty is installed, they will also appear in bogs, chaparaal, coniferous forests, dead swamps, groves, lush swamps, and woodlands.
+By default, trolls will spawn in forest, birch forest, and taiga biomes. If Biomes O' Plenty is installed, they will also appear in bogs, chaparral, coniferous forests, dead swamps, groves, lush swamps, and woodlands.
 
 # **Drops**
 Trolls have drops appropriate for their challenge rating. If a given troll has foliage on its back, it may also plant a sapling when it dies, provided there are suitable conditions for it there.
