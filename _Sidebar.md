@@ -3,7 +3,7 @@
 * * Monkey
 * * Raven
 * [Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creatures)
-* * Giant
+* * [Giant](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant)
 * * Gryphon
 * * [Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Kobold)
 * * Pegasus
