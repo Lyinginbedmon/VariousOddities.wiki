@@ -25,7 +25,7 @@
 * * [Giant Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Rat)
 * * Scorpion
 * * Giant Scorpion
-* * Troll
+* * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
 * * Uberwidren
 * * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
