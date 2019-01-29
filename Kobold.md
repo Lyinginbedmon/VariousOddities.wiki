@@ -1,6 +1,7 @@
 Kobolds are benign reptilian creatures slightly shorter in stature than a player, with a fierce communal nature. They were the first oddity to be included in _Various Oddities_ that was built entirely from scratch, appearing in version 0.01.
 
 # **Statistics**
+* Types DRAGON HUMANOID
 * Health 20
 * Armor 3
 * Damage 3
