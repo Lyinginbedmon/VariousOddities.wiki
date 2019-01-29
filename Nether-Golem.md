@@ -1,6 +1,7 @@
 Nether Golems are ancient defenders that appear in Nether Fortresses.
 
 # **Statistics**
+* Types FIRE GOLEM
 * Health 35
 * Armor 10
 * Damage 15
