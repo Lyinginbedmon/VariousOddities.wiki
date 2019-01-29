@@ -19,5 +19,7 @@ Having few natural enemies, giants are passive creatures. They are not initially
 
 Befitting their scale, giants are very unsubtle, and will cause damage to blocks they fall on as well as within their hitbox. This damage is particularly rapid the closer to the giant's head a given block is.
 
+Giants come in four breeds, though they do not currently have any gameplay distinctions between them.
+
 ## **Optional Behaviour**
 The ambient terrain damage of giants obeys the mobGriefing gamerule. Their retaliatory attacks and hostility to livestock are part of their optional AI.
