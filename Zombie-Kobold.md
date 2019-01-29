@@ -1,6 +1,7 @@
 Zombie Kobolds are the shambling undead remains of their living counterparts.
 
 # **Statistics**
+* Types UNDEAD HUMANOID
 * Health 20
 * Armor 3
 * Damage 6
