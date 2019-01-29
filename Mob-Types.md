@@ -1,4 +1,4 @@
-The mob types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed in the Adventurer's Journal after gleaning them either through inspection with a Magnifying Glass or through combat.
+The mob types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed in the Adventurer's Journal after gleaning them either through inspection with a Magnifying Glass or through combat, or through the /types command.
 
 # The Types
 Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled in the config).
