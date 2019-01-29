@@ -1,6 +1,7 @@
 Giant Rats are a much larger version of their smaller cousins and frequently serve as the _de facto_ leaders of rats of the same breed as themselves.
 
 # **Statistics**
+* Types VERMIN
 * Health 20
 * Armor 0
 * Damage 4
