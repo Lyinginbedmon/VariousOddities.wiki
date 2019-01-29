@@ -23,7 +23,7 @@
 * * Ogre
 * * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
 * * [Giant Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Rat)
-* * Scorpion
+* * [Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Scorpion)
 * * Giant Scorpion
 * * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
 * * Uberwidren
