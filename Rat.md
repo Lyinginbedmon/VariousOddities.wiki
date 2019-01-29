@@ -1,6 +1,7 @@
 Rats are small animals with a voracious appetite.
 
 # **Statistics**
+* Types VERMIN
 * Health 9
 * Armor 4
 * Damage 3.5
