@@ -3,7 +3,7 @@ The mob types system allows different mobs and players to be given specific crea
 # The Types
 Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled in the config).
 ## Supertypes
-Supertypes describe the greatest properties of a creature and are frequently the most powerful among types.
+Supertypes describe the greatest properties of a creature and are frequently the most powerful among types. A mob can have more than one supertype, but this is relatively unusual.
 ### ABERRATION
 Abberrations are strange and otherworldly, often seeming nonsensical under our current understanding of biology, anatomy, and even physics.
 ### ARTHROPOD
