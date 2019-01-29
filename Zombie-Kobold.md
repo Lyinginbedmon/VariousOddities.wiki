@@ -5,7 +5,7 @@ Zombie Kobolds are the shambling undead remains of their living counterparts.
 * Armor 3
 * Damage 6
 * Size 0.6 blocks wide by 1.6 blocks tall
-* ID varodd:kobold
+* ID varodd:zombie_kobold
 * CR 1/2
 
 # **Spawning**
