@@ -20,7 +20,7 @@
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
 * * Mimic
 * * [Nether Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/Nether-Golem)
-* * Ogre
+* * [Ogre](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ogre)
 * * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
 * * [Giant Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Rat)
 * * [Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Scorpion)
