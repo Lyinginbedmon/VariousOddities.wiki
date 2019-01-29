@@ -1,6 +1,7 @@
 Giants are a substantial revitalisation of their undead vanilla counterparts, with full AI and mechanics befitting their grandeur.
 
 # **Statistics**
+* Types GIANT
 * Health 135
 * Armor 7
 * Damage 9
