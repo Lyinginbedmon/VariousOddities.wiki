@@ -58,6 +58,8 @@ Specific players can be manipulated according to gameplay and roleplay preferenc
 
 Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once.
 
+In addition to altering the config file, types can also be viewed and altered using the /types command ingame.
+
 # Default types of vanilla mobs
 * **Blaze** - FIRE GOLEM
 * **Cave Spider** - ARTHROPOD
