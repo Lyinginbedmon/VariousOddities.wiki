@@ -48,17 +48,19 @@ Illagers are often humanoid creatures with personalities so foul they are driven
 # Customising
 Mob types are enabled by default but can be rendered purely cosmetic by disabling their benefits and drawbacks in the varodd_groups config, under "Type Effects".
 
+Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once.
+
+In addition to altering the config file, types can also be viewed and altered using the /types command ingame.
+
+## Mobs
 The types of different mobs can be manipulated by adding/removing their namespace ID from the different entries in varodd_groups, under "mob groups". For instance, rabbits could be classed as ILLAGER ABERRATION by adding "minecraft:rabbit" under the ILLAGER and ABERRATION entries. It is not currently possible to assign specific types to specific mobs, only to all mobs of the same type.
 
 If type effects are enabled, removing types from creatures can affect vanilla behaviours. For instance, removing UNDEAD from vanilla zombies will prevent them from being affected by the Smite enchantment.
 
+## Players
 Unless specific types are assigned to them, players are considered to be the types for which "minecraft:player" has been assigned in the mob groups. By default, this is set to HUMANOID.
 
 Specific players can be manipulated according to gameplay and roleplay preferences in the same way by adding their case-sensitive username to the appropriate type entries in varodd_groups, under "player groups". As an example, here "Lyinginbedmon" is classed as HOLY FEY by default.
-
-Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once.
-
-In addition to altering the config file, types can also be viewed and altered using the /types command ingame.
 
 # Default types of vanilla mobs
 * **Blaze** - FIRE GOLEM
