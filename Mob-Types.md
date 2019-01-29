@@ -88,7 +88,7 @@ Specific players can be manipulated according to gameplay and roleplay preferenc
 * **Vex** - FEY
 * **Villager** - HUMANOID
 * **Vindicator** - ILLAGER HUMANOID
-* **With** - HUMANOID
+* **Witch** - HUMANOID
 * **Wither** - EVIL UNDEAD
 * **Wither Skeleton** - UNDEAD
 * **Zombie** - UNDEAD HUMANOID
