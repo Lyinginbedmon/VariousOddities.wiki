@@ -1,7 +1,7 @@
 End Golems are the overseers of defences for the long-abandoned cities found on the fringes of the End.
 
 # **Statistics**
-* Types FIRE GOLEM
+* Types GOLEM
 * Health 35
 * Armor 10
 * Damage 15
