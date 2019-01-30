@@ -36,7 +36,7 @@
 * Items
 * Magic
 * [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
-* Status effects
+* [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
 **Misc**
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
