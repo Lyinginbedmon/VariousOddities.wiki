@@ -1,0 +1,25 @@
+_Various Oddities_ implements a variety of status effects, both to implement new functions and to bridge the gap between early-game and late-game effects.
+
+# Climbing
+The Climbing effect enables players to climb on any solid vertical surface as though by a ladder, including using Sneak to hold position and descending slowly. Higher levels of this effect enable more rapid vertical movement.
+
+# Deafened
+This effect prevents the player from receiving any sound events and, if enabled in the config, also prevents the receipt of any chat messages whilst the effect is active.
+
+# Entangled
+Entangled is a high-strength Slowness effect. At all levels it reduces targets to 0.1% of their normal movement speed. As this is not a 100% reduction, it can be defeated by the Ring of Unfettered Motion. Entangled creatures can be identified by the writing vines encircling them.
+
+# Fall/Magic/Projectile/Wither Immunity
+These effects provide complete immunity to their respective damage type, similar to the function of vanilla Fire Resistance against fire damage.
+
+# Petrified
+Petrified is a substantially more severe form of Slowness, effecting a 100% reduction to movement speed, flying speed, and attack damage as well as a 90% reduction to reach distance. Petrified creatures can be identified by their stone physical forms.
+
+# Fall/Fire/Magic/Projectile/Wither Resistance
+These effects provide 20% reduction of the relevant damage type to the affected creature, in line with the function of vanilla Resistance against all damage types.
+
+# Revealed
+Revealed functions like a low-grade equivalent of the vanilla Glowing effect, by making the target visible with a highlight regardless of efforts to conceal themselves (though not through terrain). However, it is specific as to which players are able to perceive the highlight effect, usually only the player who applied the effect to the target, preventing universal discovery of concealed creatures.
+
+# Swim Boost
+Swim Boost functions identically to Speed, except it is significantly more powerful and only functions whilst the user is in water.
