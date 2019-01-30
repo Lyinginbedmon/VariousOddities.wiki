@@ -14,7 +14,7 @@
 * [Monsters](https://github.com/Lyinginbedmon/VariousOddities/wiki/Monsters)
 * * Bulette
 * * Disembodied Head
-* * End Golem
+* * [End Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/End-Golem)
 * * Floating Skull
 * * Giant Zombie
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
