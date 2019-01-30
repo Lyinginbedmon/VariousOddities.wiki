@@ -16,7 +16,7 @@ These effects provide complete immunity to their respective damage type, similar
 Petrified is a substantially more severe form of Slowness, effecting a 100% reduction to movement speed, flying speed, and attack damage as well as a 90% reduction to reach distance. Petrified creatures can be identified by their stone physical forms.
 
 # Fall/Fire/Magic/Projectile/Wither Resistance
-These effects provide 20% reduction of the relevant damage type to the affected creature, in line with the function of vanilla Resistance against all damage types.
+These effects provide 20% reduction of the relevant damage type per level to the affected creature, in line with the function of vanilla Resistance against all damage types.
 
 # Revealed
 Revealed functions like a low-grade equivalent of the vanilla Glowing effect, by making the target visible with a highlight regardless of efforts to conceal themselves (though not through terrain). However, it is specific as to which players are able to perceive the highlight effect, usually only the player who applied the effect to the target, preventing universal discovery of concealed creatures.
