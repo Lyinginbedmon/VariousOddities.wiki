@@ -15,10 +15,10 @@ The biomequery command is a utility command used when setting up natural spawn c
 * * Returns a list of mobs, grouped by their creature type, that will spawn in the Biomes O' Plenty bayou biome (provided Biomes O' Plenty is installed), along with their individual spawn weights
 
 # /journal
-* `/journal <add> [target username] <entry>`
-* `/journal <clear> [target username]`
-* `/journal <list> [target username]`
-* `/journal <remove> [target username] <entry>`
+* `/journal <add> [username] <entry>`
+* `/journal <clear> [username]`
+* `/journal <list> [username]`
+* `/journal <remove> [username] <entry>`
 
 The journal command is used to alter and view a player's Adventurer's Journal data.
 
