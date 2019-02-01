@@ -40,4 +40,5 @@
 
 **Misc**
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
+* Commands
 * The Config
