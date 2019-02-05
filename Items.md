@@ -18,6 +18,6 @@ The Lantern of Revealing is a portable light source imbued with the revealing ma
 ## Ring of Regeneration
 The Ring of Regeneration is a ring bauble which comes in variants between I and V and provides the wearer with passive health regeneration equal to 1 + its tier every 4 seconds (configurable). This healing is not a status effect and so stacks with the Regeneration effect.
 ## Ring of Unfettered Motion
-The Ring of Unfettered Motion is a ring bauble which counteracts any effect that reduces the wearer's movement speed, save for those that reduce it to zero.
+The Ring of Unfettered Motion is a ring bauble which counteracts any effect that reduces the wearer's movement speed, save for those that reduce it to zero. It does not affect slow effects that do not actively target the wearer, such as that of ice or soulsand.
 ## Scarab of Protection
 The Scarab of Protection is an amulet bauble which prevents instances of fatal damage to the wearer up to 12 times before breaking. It also prevents any magic or void damage, regardless of volume, though this still damages it.
