@@ -31,7 +31,7 @@ Every 15 seconds or so, the Uberwidren will spawn several Widrekinder in its vic
 
 Whilst the Uberwidren's melee attacks are impressive by themselves, they also deal significant bonus damage to any worn armors and, in the case of modded or otherwise unbreakable armors, can tear them clean off of the victim's body. Like the Wither, the Uberwidren periodically launches exploding skulls at its enemies, but can fire up to three at once at up to three targets.
 
-Finally, the Uberwidren has a substantial resistance to damage. Damage values after a soft cap are reduced by 90%, stopping completely at a hard cap. These values are configurable, defaulting to 20 and 50 respectively. Unless altered in the config settings, this means it would take 320 damage to deal only 50 damage to the Uberwidren.
+Finally, the Uberwidren has a substantial resistance to damage. Damage values after a soft cap are reduced by 90%, stopping completely at a hard cap. These values are configurable, defaulting to 20 and 50 respectively. Unless altered in the config settings, this means it would take 320 damage to deal only 50 damage to the Uberwidren. As a boss mob, it also gradually recovers its lost health.
 
 ## **Optional Behaviour**
 The Uberwidren's hostilities are all controlled by its optional AI and its terrain damage is affected by the mobGriefing gamerule.
