@@ -22,6 +22,8 @@ As the Uberwidren is expected to be a challenging foe regardless of equipment or
 
 If momentarily forced back beyond the edge of reality, it will grace the champion(s) with one or more items replicating a fraction of its abilities. These include a melee weapon able to shred and remove armor, a helmet that autonomously engages nearby foes with wither skulls, and other such items. It will also occasionally drop decorative statues to declare your grand accomplishment.
 
+The Uberwidren is always curious of powerful mortals, and may choose to keep an eye on you should you survive an encounter with it...
+
 # **Behaviour**
 The Uberwidren typically travels hovering slightly above the ground, but will resort to full-fledged flight when engaging airborne opponents or when it cannot find a route to them through existing terrain. Like the Wither, it will destroy terrain that gets in its way in either form.
 
