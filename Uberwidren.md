@@ -4,7 +4,7 @@ The Uberwidren is a much more powerful version of the Wither, pulled from beyond
 
 # **Statistics**
 * Types OUTSIDER
-* Health 400 + 200 per player within 128 blocks
+* Health 200 + 200 per player within 128 blocks
 * Armor 8
 * Damage 18
 * Size 2.8 blocks wide by 6.0 blocks tall
