@@ -4,7 +4,7 @@ _Various Oddities_ implements a variety of status effects, both to implement new
 The Climbing effect enables players to climb on any solid vertical surface as though by a ladder, including using Sneak to hold position and descending slowly. Higher levels of this effect enable more rapid vertical movement.
 
 # Deafened
-This effect prevents the player from receiving any sound events and, if enabled in the config, also prevents the receipt of any chat messages whilst the effect is active.
+This effect prevents the player from receiving any sound events and, if enabled in the config, also prevents the receipt of any chat messages whilst the effect is active. This effect is most commonly the result of Sonic damage.
 
 # Entangled
 Entangled is a high-strength Slowness effect. At all levels it reduces targets to 0.1% of their normal movement speed. As this is not a 100% reduction, it can be defeated by the Ring of Unfettered Motion. Entangled creatures can be identified by the writing vines encircling them.
