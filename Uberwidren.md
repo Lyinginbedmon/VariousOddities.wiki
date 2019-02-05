@@ -25,7 +25,7 @@ If momentarily forced back beyond the edge of reality, it will grace the champio
 # **Behaviour**
 The Uberwidren typically travels hovering slightly above the ground, but will resort to full-fledged flight when engaging airborne opponents or when it cannot find a route to them through existing terrain. Like the Wither, it will destroy terrain that gets in its way in either form.
 
-The Uberwidren does not tolerate challengers to its supremacy and will dismiss nearby boss mobs from existence before engaging mortal aggressors. The Uberwidren will also periodically attempt to remove beneficial status effects from nearby players and apply them to itself.
+The Uberwidren does not tolerate challengers to its supremacy and will dismiss nearby boss mobs from existence before engaging mortal aggressors (similarly, only one Uberwidren mob can be spawned or loaded at once). The Uberwidren will also periodically attempt to remove beneficial status effects from nearby players and apply them to itself.
 
 Every 15 seconds or so, the Uberwidren will spawn several Widrekinder in its vicinity, up to a local spawn limit of 16. These Widrekinder deal little damage directly, but will intentionally get in the way of players trying to attack the Uberwidren and when slain will heal the Uberwidren equal to the amount of damage they received.
 
