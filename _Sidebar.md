@@ -26,7 +26,7 @@
 * * [Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Scorpion)
 * * [Giant Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Scorpion)
 * * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
-* * Uberwidren
+* * [Uberwidren](https://github.com/Lyinginbedmon/VariousOddities/wiki/Uberwidren)
 * * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
 * * [Giant Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Crab)
