@@ -12,11 +12,11 @@ Items within a category display it in their tooltip when sneaking.
 
 # Minor Magic Items
 ## Ring of Climbing
-The Ring of Climbing is a ring bauble that provides the wearer with the Climbing status effect, allowing them to climb vertical surfaces as though on a ladder.
+The Ring of Climbing is a ring bauble that provides the wearer with the [Climbing](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects#climbing) status effect, allowing them to climb vertical surfaces as though on a ladder.
 ## Ring of Jumping
 The Ring of Jumping is a ring bauble that provides the wearer with the Jump Boost status effect, improving their jump height.
 ## Ring of Swimming
-The Ring of Swimming is a ring bauble that provides the wearer with the Swim Boost status effect, improving their movement when in water.
+The Ring of Swimming is a ring bauble that provides the wearer with the [Swim Boost](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects#swim-boost) status effect, improving their movement when in water.
 
 # Medium Magic Items
 ## Boots of Speed
@@ -30,11 +30,11 @@ The Horn of Blasting is a temperamental sonic device which, when used, creates a
 ## Immovable Rod
 The Immovable Rod is a block which cannot be destroyed, mined, or exploded by any means and also functions as a ladder. In addition, it can be placed in midair and retrieved by right-clicking whilst sneaking. This allows it to be used as a discrete means of reaching otherwise unobtainable areas as well as an impromptu barricade.
 ## Improved Ring of Climbing
-The Improved Ring of Climbing is a ring bauble that provides the wearer with the Climbing II status effect, allowing them to climb vertical surfaces as though on a ladder.
+The Improved Ring of Climbing is a ring bauble that provides the wearer with the [Climbing II](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects#climbing) status effect, allowing them to climb vertical surfaces as though on a ladder.
 ## Improved Ring of Jumping
 The Improved Ring of Jumping is a ring bauble that provides the wearer with the Jump Boost II status effect, improving their jump height.
 ## Improved Ring of Swimming
-The Improved Ring of Swimming is a ring bauble that provides the wearer with the Swim Boost II status effect, improving their movement when in water.
+The Improved Ring of Swimming is a ring bauble that provides the wearer with the [Swim Boost II](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects#swim-boost) status effect, improving their movement when in water.
 ## Periapt of Antitoxin
 The Periapt of Antitoxin is an amulet bauble that renders the wearer immune to Poison and Wither effects.
 ## Ring of Blinking
@@ -50,7 +50,7 @@ The Greater Horn of Blasting is an improved form of the Horn of Blasting which d
 ## Hunter's Eye
 The Hunter's Eye is a helmet item which can temporarily petrify mobs and players the wearer is looking at when they sneak, up to 10 times per day. Once depleted, it cannot be used again until the wearer sleeps in a bed.
 ## Lantern of Revealing
-The Lantern of Revealing is a portable light source imbued with the revealing magic of the Dust of Revealing. Like mundane lanterns it can be placed as a block and controlled with redstone, but its most potent ability is to passively affect nearby mobs and players with the Revealed status effect whether in block form or whilst held.
+The Lantern of Revealing is a portable light source imbued with the revealing magic of the Dust of Revealing. Like mundane lanterns it can be placed as a block and controlled with redstone, but its most potent ability is to passively affect nearby mobs and players with the [Revealed](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects#revealed) status effect whether in block form or whilst held.
 ## Ring of Regeneration
 The Ring of Regeneration is a ring bauble which comes in variants between I and V and provides the wearer with passive health regeneration equal to 1 + its tier every 4 seconds (configurable). This healing is not a status effect and so stacks with the Regeneration effect.
 ## Ring of Unfettered Motion
