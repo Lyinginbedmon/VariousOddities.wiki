@@ -29,6 +29,7 @@
 * * [Uberwidren](https://github.com/Lyinginbedmon/VariousOddities/wiki/Uberwidren)
 * * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
+* * [Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Crab)
 * * [Giant Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Crab)
 
 **Gameplay**
