@@ -1,7 +1,7 @@
 Giant Crabs are a dangerous early-game threat that lurks in the otherwise-serene oceans.
 
 # **Statistics**
-* Types AQUATIC VERMIN
+* Types AQUATIC ARTHROPOD
 * Health 30
 * Armor 10
 * Damage 6
