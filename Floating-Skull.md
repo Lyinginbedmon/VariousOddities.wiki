@@ -4,7 +4,7 @@ Floating Skulls are a type of animated skull detached from the rest of its forme
 * Types UNDEAD
 * Health 10
 * Armor 0
-* Damage 4 - 5 dependeing on type
+* Damage 4 - 5 depending on type
 * Size 0.6 blocks wide by 0.493 blocks tall
 * ID varodd:skull
 * CR 1/5 - 3/7 depending on type
