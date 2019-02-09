@@ -18,7 +18,7 @@
 * * Floating Skull
 * * Giant Zombie
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
-* * Mimic
+* * [Mimic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mimic)
 * * [Nether Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/Nether-Golem)
 * * [Ogre](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ogre)
 * * [Rat](https://github.com/Lyinginbedmon/VariousOddities/wiki/Rat)
