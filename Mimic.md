@@ -10,7 +10,7 @@ Mimics are sneaky creatures resembling chests that act as ambush predators by wa
 * CR 4
 
 # **Spawning**
-By default, mimics will occasionally spawn in swamps.
+By default, mimics will occasionally spawn in swamps. If Biomes O' Plenty is installed, they can also occur in ominous woods.
 
 ## **Breeding**
 Though mimics do not breed, they do possess an unusual spawning method. When a chest is near to a monster spawner as it attempts to spawn mobs, there is a chance that it will convert the chest (contents and all) into a new mimic. This makes underground dungeons the most common encounter location for mimics.
