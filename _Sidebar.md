@@ -13,9 +13,9 @@
 * * Warg
 * [Monsters](https://github.com/Lyinginbedmon/VariousOddities/wiki/Monsters)
 * * Bulette
-* * Disembodied Head
+* * [Disembodied Head](https://github.com/Lyinginbedmon/VariousOddities/wiki/Disembodied-Head)
 * * [End Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/End-Golem)
-* * Floating Skull
+* * [Floating Skull](https://github.com/Lyinginbedmon/VariousOddities/wiki/Floating-Skull)
 * * Giant Zombie
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
 * * [Mimic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mimic)
