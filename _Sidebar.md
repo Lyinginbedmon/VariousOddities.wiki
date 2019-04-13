@@ -18,6 +18,7 @@
 * * [Floating Skull](https://github.com/Lyinginbedmon/VariousOddities/wiki/Floating-Skull)
 * * Giant Zombie
 * * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
+* * Megaraptor
 * * [Mimic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mimic)
 * * [Nether Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/Nether-Golem)
 * * [Ogre](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ogre)
@@ -26,7 +27,9 @@
 * * [Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Scorpion)
 * * [Giant Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Scorpion)
 * * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
+* * Tyrannosaurus
 * * [Uberwidren](https://github.com/Lyinginbedmon/VariousOddities/wiki/Uberwidren)
+* * Velociraptor
 * * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
 * * [Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Crab)
