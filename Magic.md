@@ -25,3 +25,60 @@ Each spellbook requires at least one (1) page to add a given spell, with more po
 
 ## Wands
 Wands are a more durable form of spellcasting than scrolls, being able to cast their contained spells fifty (50) times before breaking. However, they can only ever contain a single spell and its power is limited to lower-tiers (unless NBT data is used to modify their contents). Wands cannot currently be crafted, but can occur as loot.
+
+# Schools of Magic
+Each spell has a school which roughly defines its effect. For instance, Evocation spells typically create something from nothing that doesn't last very long, Conjuration spells create a more long-lasting result, and Transmutation spells change one thing into another. Additionally, spells may have descriptors that further refine the general description of their effects.
+
+Different mob types can be resistant or vulnerable to spells of a certain descriptor or entire schools.
+
+## Abjuration
+Abjuration is the magic of law and order, frequently preventing effects from functioning, spells from being cast, and creating imposing barriers.
+## Conjuration
+Conjuration is the magic of lasting creation, frequently providing healing effects and producing mobs and items.
+## Divination
+Divination is the magic of observation, frequently allowing insight into events and piercing defenses against spying.
+## Enchantment
+Enchantment is the magic of compulsion, frequently causing creatures to act against their own will.
+## Evocation
+Evocation is the magic of brief creation, frequently providing instantaneous or short-lived effects and summoning temporary projectiles.
+## Illusion
+Illusion is the magic of deception, frequently creating half-real sounds and imagery to fool observers.
+## Necromancy
+Necromancy is the magic of the dead, frequently interacting with and bolstering undead mobs.
+## Transmutation
+Transmutation is the magic of change, frequently altering the nature of a target from one substance to another.
+
+# Spells
+* **Bull's Strength**
+* * Transmutation
+* * Provides the target with the Strength effect for 3 minutes.
+* **Circle Against Evil**
+* * Abjuration (Good)
+* * Creates a wide circular region that prevents or traps EVIL creatures, lasting 50 minutes.
+* **Circle Against Holy**
+* * Abjuration (Evil)
+* * Creates a wide circular region that prevents or traps HOLY creatures, lasting 50 minutes.
+* **Cure Minor Wounds**
+* * Conjuration (Healing)
+* * Heals the target for 1 point of damage.
+* **Cure Light Wounds**
+* * Conjuration (Healing)
+* * Heals the target for 2-9 points of damage.
+* **Cure Moderate Wounds**
+* * Conjuration (Healing)
+* * Heals the target for 5-19 points of damage.
+* **Cure Serious Wounds**
+* * Conjuration (Healing)
+* * Heals the target for 8-29 points of damage.
+* **Hold Monster**
+* * Enchantment (Mind-Affecting)
+* * Paralyses the target with Slowness 5 for 54 seconds.
+* **Hold Person**
+* * Enchantment (Mind-Affecting)
+* * Paralyses the target HUMANOID with Slowness 5 for 24 seconds.
+* **Invisibility**
+* * Illusion
+* * Provides the target with the Invisibility effect for 3 minutes.
+* **Ray of Enfeeblement**
+* * Necromancy
+* * Provides the target with the Weakness effect for 60 seconds.
