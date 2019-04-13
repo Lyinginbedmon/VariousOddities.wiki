@@ -1,7 +1,5 @@
 _Various Oddities_ includes its own magic system, to help bridge the gap between vanilla combat and the more powerful oddities, as well as to diversify player options in both combat and general play.
 
-Using NBT data, spells can be added to any item, but the items currently able to actually cast those spells are scrolls, wands, and spellbooks. All spells can be obtained in scroll form through inscribing, though higher power spells require an Inscribing Table and cannot be inscribed by hand.
-
 # Inscribing
 Inscribing is the process of writing a given spell onto a piece of paper so that it can be cast. Each spell is given a randomised combination of the four (4) colours of Inscribing Ink when a world is first generated, and this combination must be entered into an inscribing window (either by right-clicking vanilla paper with one or more inks in your inventory, or by using an Inscribing Table) in order to obtain that spell.
 
@@ -13,6 +11,12 @@ A distinguishing feature between inscribing by hand and using an Inscribing Tabl
 Inscribing Ink is crafted from Bottles o' Experience, a Gold Nugget, and a corresponding dye. It comes in four (4) colours: red, green, blue, and white. In addition to its use in inscribing, it can be placed on the ground similar to redstone.
 
 # Spell Containers
+Using NBT data, spells can be added to any item, but the items currently able to actually cast those spells are scrolls, wands, and spellbooks. All spells can be obtained in scroll form through inscribing, though higher power spells require an Inscribing Table and cannot be inscribed by hand.
+
+An item containing a spell may appear to have a small red 'X' over its icon, this indicates that the contained spell cannot presently be cast for one reason or another. In many cases, this is due to a lack of valid target(s), but further detail can be obtained by reviewing its tooltip (in the case of scrolls, spellbooks, and wands).
+
+Using NBT data to attach a spell to an item not able to cast them (for instance, a Nether Star) can be done to indicate important locations in adventure maps and the like, by restricting the contexts in which the contained spell may be cast.
+
 ## Scrolls
 Scrolls are the most basic form of spellcasting. They usually contain a single spell (though compound scrolls can occur as loot and function like single-use spellbooks) and are single-use, breaking after a single casting. Scrolls can be created through inscribing (see above).
 
