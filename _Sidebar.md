@@ -39,6 +39,9 @@
 * Alchemy
 * [Items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Items)
 * [Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic)
+* * [Inscribing](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#inscribing)
+* * [Schools of Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#schools-of-magic)
+* * [Spells](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#spells)
 * [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
