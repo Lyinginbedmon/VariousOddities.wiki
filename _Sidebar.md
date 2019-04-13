@@ -35,7 +35,7 @@
 **Gameplay**
 * Alchemy
 * [Items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Items)
-* Magic
+* [Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic)
 * [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
