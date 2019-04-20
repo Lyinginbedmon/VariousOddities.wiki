@@ -7,7 +7,7 @@
 * * Gryphon
 * * [Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Kobold)
 * * Pegasus
-* * The Lim
+* * [The Lim](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Lim)
 * * Winged Donkey
 * * Worg
 * * Warg
