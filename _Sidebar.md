@@ -1,12 +1,8 @@
 **The Oddities**
 * [Ambient mobs](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ambient)
-* * Monkey
-* * Raven
 * [Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creatures)
 * [Monsters](https://github.com/Lyinginbedmon/VariousOddities/wiki/Monsters)
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
-* * [Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Crab)
-* * [Giant Crab](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Crab)
 
 **Gameplay**
 * Alchemy
