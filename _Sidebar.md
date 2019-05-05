@@ -17,5 +17,6 @@
 **Misc**
 * [Blocks](https://github.com/Lyinginbedmon/VariousOddities/wiki/Blocks)
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
+* * [Loot](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating#loot)
 * [Commands](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands)
 * The Config
