@@ -15,6 +15,7 @@
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
 **Misc**
+* [Blocks](https://github.com/Lyinginbedmon/VariousOddities/wiki/Blocks)
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
 * [Commands](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands)
 * The Config
