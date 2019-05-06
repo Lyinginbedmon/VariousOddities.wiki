@@ -10,7 +10,7 @@
 * [Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic)
 * * [Inscribing](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#inscribing)
 * * [Schools of Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#schools-of-magic)
-* * [Spells](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#spells)
+* * [Spells](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells)
 * [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
 * * [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#supertypes)
 * * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#subtypes)
