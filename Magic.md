@@ -51,38 +51,3 @@ Illusion is the magic of deception, frequently creating half-real sounds and ima
 Necromancy is the magic of the dead, frequently interacting with and bolstering undead mobs.
 ## Transmutation
 Transmutation is the magic of change, frequently altering the nature of a target from one substance to another.
-
-# Spells
-* **Bull's Strength**
-* * Transmutation
-* * Provides the target with the Strength effect for 3 minutes.
-* **Circle Against Evil**
-* * Abjuration (Good)
-* * Creates a wide circular region that prevents or traps EVIL creatures, lasting 50 minutes.
-* **Circle Against Holy**
-* * Abjuration (Evil)
-* * Creates a wide circular region that prevents or traps HOLY creatures, lasting 50 minutes.
-* **Cure Minor Wounds**
-* * Conjuration (Healing)
-* * Heals the target for 1 point of damage.
-* **Cure Light Wounds**
-* * Conjuration (Healing)
-* * Heals the target for 2-9 points of damage.
-* **Cure Moderate Wounds**
-* * Conjuration (Healing)
-* * Heals the target for 5-19 points of damage.
-* **Cure Serious Wounds**
-* * Conjuration (Healing)
-* * Heals the target for 8-29 points of damage.
-* **Hold Monster**
-* * Enchantment (Mind-Affecting)
-* * Paralyses the target with Slowness 5 for 54 seconds.
-* **Hold Person**
-* * Enchantment (Mind-Affecting)
-* * Paralyses the target HUMANOID with Slowness 5 for 24 seconds.
-* **Invisibility**
-* * Illusion
-* * Provides the target with the Invisibility effect for 3 minutes.
-* **Ray of Enfeeblement**
-* * Necromancy
-* * Provides the target with the Weakness effect for 60 seconds.
