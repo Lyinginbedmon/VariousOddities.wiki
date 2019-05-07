@@ -5,7 +5,7 @@
 * [Water Creatures](https://github.com/Lyinginbedmon/VariousOddities/wiki/Water-Creatures)
 
 **Gameplay**
-* Alchemy
+* [Alchemy](https://github.com/Lyinginbedmon/VariousOddities/wiki/Alchemy)
 * [Items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Items)
 * [Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic)
 * * [Inscribing](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#inscribing)
