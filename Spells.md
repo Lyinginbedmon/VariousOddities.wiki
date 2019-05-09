@@ -58,6 +58,12 @@ Heals the target (or yourself, alternatively) for 8-29 points of damage. As this
 * **Duration:** 30 minutes
 
 Creates a 6 block radius sphere of darkness within which creatures are afflicted with Blindness.
+### Disintegrate
+* Transmutation
+* **Level:** 6
+* **Duration:** Instantaneous
+
+Fires a beam that destroys up to 27 blocks upon contact with solid matter, or deals between 22-132 damage to the first creature it strikes. Creatures killed by this spell leave behind a small pile of dust, but no loot drops.
 ### Dispel Magic
 * Abjuration
 * **Level:** 3
