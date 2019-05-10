@@ -55,7 +55,7 @@ Heals the target (or yourself, alternatively) for 8-29 points of damage. As this
 ### Darkness
 * Evocation (Darkness)
 * **Level:** 2
-* **Duration:** 30 minutes
+* **Duration:** 30 minutes (Dismissible)
 
 Creates a 6 block radius sphere of darkness within which creatures are afflicted with Blindness.
 ### Disintegrate
@@ -127,7 +127,7 @@ Provides the target with the Weakness effect for 1 minute.
 ### Silence
 * Illusion
 * **Level:** 2
-* **Duration:** 30 minutes
+* **Duration:** 30 minutes (Dismissible)
 
 Creates a 6 block radius spherical region in which creatures are afflicted with the Deafened status effect.
 ### Slow
@@ -139,9 +139,15 @@ Afflicts the target creature with the Slowness status effect for 18 seconds.
 ### Wall of Fire
 * Evocation (Fire)
 * **Level:** 4
-* **Duration:** 5 minutes
+* **Duration:** 5 minutes (Dismissible)
 
 Creates a powerful wall (or ring, alternatively) of fire focused on the target position. Sections of this wall deal fire damage to any creature or item passing through or standing in them, and cannot be extinguished by mundane means.
+### Wall of Force
+* Evocation (Force)
+* **Level:** 5
+* **Duration:** 54 seconds (Dismissible)
+
+Creates an impenetrable wall of pure force. This wall has the same properties as vanilla barrier blocks, but can be destroyed by *Disintegrate*.
 ### Wall of Ice
 * Evocation (Cold)
 * **Level:** 4
