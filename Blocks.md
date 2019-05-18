@@ -10,6 +10,8 @@ It can be fed by hand or with a hopper and extracted from as well, though extrac
 Conjured Ice is created by the *Wall of Ice* spell and is similar in durability to vanilla stone despite its translucence. Moreover, it cannot be obtained using Silk Touch, is unaffected by pistons, and if broken leaves behind a temporary cloud of freezing cold air. It can also be melted using sufficient volumes of light, but does not create water when melted.
 ## Conjured Iron
 Conjured Iron is created by the *Wall of Iron* spell and is identical in durability to vanilla blocks of iron. It cannot be obtained using Silk Touch, is unaffected by pistons, and drops Iron Chunks when broken. These chunks can be smelted into iron ingots, and each block drops 1-4 chunks. This makes conjured iron blocks more valuable than iron ore but less valuable than the blocks of iron they emulate.
+## Conjured Web
+Conjured Web is created by the *Web* spell and is significantly less durable and more flammable than vanilla webs. It cannot be obtained using Silk Touch or shears, but can be affected by pistons.
 ## Immovable Rod
 The Immovable Rod is a magical block that resists movement or destruction by any means. It can be retrieved by sneaking and right-clicking, depositing itself directly into your inventory. It also serves as a ladder, allowing a pair of rods to serve as an endless staircase.
 ## Inscribing Table
