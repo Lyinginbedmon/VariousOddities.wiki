@@ -79,6 +79,12 @@ Prevents any attempts to remove the target lock by force. Does not prevent inter
 * **Duration:** 30 minutes (Dismissible)
 
 Creates a 6 block radius spherical region in which creatures are afflicted with the Deafened status effect.
+### Web
+* Conjuration
+* **Level:** 2
+* **Duration:** 30 minutes (Dismissible)
+
+Fills a wide area with temporary Conjured Web, making passage through significantly more difficult.
 ## Level 3
 ### Arcane Sight
 * Divination
@@ -91,13 +97,21 @@ Provides the caster with the Arcane Sight status effect for 5 minutes. This allo
 * **Level:** 3
 * **Duration:** 50 minutes
 
-Creates a 3 block radius circular region that prevents EVIL/HOLY creatures from entering. Alternatively, prevents the first such creature that enters from leaving for the duration of the spell.
+Creates a 3 block radius circular region that prevents EVIL/HOLY creatures from entering. Alternatively, prevents the first such creature that enters from leaving for the duration of the spell. If such an ensnared creature manages to escape by at least 16 blocks, the spell immediately ends.
+
+**Note:** This spell requires a pair of two appropriately-coloured inscribing ink circles, one inset into the other. These circles must be size 3x3 and 7x7 respectively.
 ### Cure Serious Wounds
 * Conjuration (Healing)
 * **Level:** 3
 * **Duration:** Instantaneous
 
 Heals the target (or yourself, alternatively) for 8-29 points of damage. As this is a healing effect, it can be used to damage UNDEAD creatures.
+### Deeper Darkness
+* Evocation (Darkness)
+* **Level:** 3
+* **Duration:** 100 minutes (Dismissible)
+
+An improved version of *Darkness*, with three times the affected area and a significantly greater duration.
 ### Dispel Magic
 * Abjuration
 * **Level:** 3
@@ -117,6 +131,12 @@ Produces a small fireball which detonates violently on impact with a creature or
 
 Afflicts the target creature with the Slowness status effect for 18 seconds.
 ## Level 4
+### Dimensional Anchor
+* Abjuration
+* **Level:** 4
+* **Duration:** Instantaneous
+
+Afflicts the target creature with the Anchored status effect, preventing teleportation and the use of portals for 7 minutes.
 ### Wall of Fire
 * Evocation (Fire)
 * **Level:** 4
@@ -175,4 +195,12 @@ Creates a resilient wall of Conjured Iron blocks focused on the target position.
 
 Provides the caster with the Arcane Sight II status effect for 13 minutes. This allows them to identify ongoing spell objects, as well as the active spell within them.
 ## Level 8
+### Dimensional Lock
+* Abjuration
+* **Level:** 8
+* **Duration:** 5 hours
+
+Afflicts the target region with the Anchored status effect, preventing teleportation or portal use out of the area. If the affected region is loaded while the spell is active, also prevents teleportation or portal usage that would cause creatures to enter it.
+
+**Note:** In the case of portals (such as Nether portals), this is calculated based on where the portal would place the creature, not necessarily where they actually appear. Nether portals target a position and then route to a portal in the vicinity of that position, so placing a *dimensional lock* directly infront of a given portal may not prevent its usage as one might expect.
 ## Level 9
