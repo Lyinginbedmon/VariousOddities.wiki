@@ -1,5 +1,5 @@
 ## Acid
-Acid is a liquid that can be obtained in a bucket in the Creative menu or in flowing form through the vial of acid or the *Acid Arrow* spell. When updated it will destroy blocks of insufficient hardness in its vicinity and flow into them when possible. This affects all blocks of hardness 2 or lower (unbreakable blocks, such as bedrock or end portal frames, are unaffected), so materials such as blocks of iron are unaffected.
+Acid is a liquid that can be obtained in a bucket in the Creative menu or in flowing form through the vial of acid or the [*Acid Arrow*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#acid-arrow) spell. When updated it will destroy blocks of insufficient hardness in its vicinity and flow into them when possible. This affects all blocks of hardness 2 or lower (unbreakable blocks, such as bedrock or end portal frames, are unaffected), so materials such as blocks of iron are unaffected.
 
 Entities partially or fully immersed in acid will take acid damage, causing their held items and armour to rapidly degrade.
 ## Alchemical Centrifuge
@@ -7,11 +7,11 @@ The Alchemical Centrifuge is a peculiar container block used to help automate th
 
 It can be fed by hand or with a hopper and extracted from as well, though extraction requires removing the cauldron underneath, unless a non-vanilla means of interaction is used.
 ## Conjured Ice
-Conjured Ice is created by the *Wall of Ice* spell and is similar in durability to vanilla stone despite its translucence. Moreover, it cannot be obtained using Silk Touch, is unaffected by pistons, and if broken leaves behind a temporary cloud of freezing cold air. It can also be melted using sufficient volumes of light, but does not create water when melted.
+Conjured Ice is created by the [*Wall of Ice*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#wall-of-ice) spell and is similar in durability to vanilla stone despite its translucence. Moreover, it cannot be obtained using Silk Touch, is unaffected by pistons, and if broken leaves behind a temporary cloud of freezing cold air. It can also be melted using sufficient volumes of light, but does not create water when melted.
 ## Conjured Iron
-Conjured Iron is created by the *Wall of Iron* spell and is identical in durability to vanilla blocks of iron. It cannot be obtained using Silk Touch, is unaffected by pistons, and drops Iron Chunks when broken. These chunks can be smelted into iron ingots, and each block drops 1-4 chunks. This makes conjured iron blocks more valuable than iron ore but less valuable than the blocks of iron they emulate.
+Conjured Iron is created by the [*Wall of Iron*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#wall-of-iron) spell and is identical in durability to vanilla blocks of iron. It cannot be obtained using Silk Touch, is unaffected by pistons, and drops Iron Chunks when broken. These chunks can be smelted into iron ingots, and each block drops 1-4 chunks. This makes conjured iron blocks more valuable than iron ore but less valuable than the blocks of iron they emulate.
 ## Conjured Web
-Conjured Web is created by the *Web* spell and is significantly less durable and more flammable than vanilla webs. It cannot be obtained using Silk Touch or shears, but can be affected by pistons.
+Conjured Web is created by the [*Web*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#web) spell and is significantly less durable and more flammable than vanilla webs. It cannot be obtained using Silk Touch or shears, but can be affected by pistons.
 ## Immovable Rod
 The Immovable Rod is a magical block that resists movement or destruction by any means. It can be retrieved by sneaking and right-clicking, depositing itself directly into your inventory. It also serves as a ladder, allowing a pair of rods to serve as an endless staircase.
 ## Inscribing Table
@@ -27,7 +27,7 @@ Lanterns can be turned on or off by interacting with them or through a redstone 
 ## Lantern of Revealing
 The Lantern of Revealing is a magical block identical in function to a mundane lantern, but additionally applies the Revealed status effect to all creatures within its illuminated area.
 ## Locks
-Locks are a means of preventing access to a given container block (such as a chest or furnace). Placing a lock against such a container and closing it prevents anyone (including you) from accessing it. The lock can only be interacted with by its owner, but other players may use a crowbar to loudly remove a given lock at the expense of durability damage to the crowbar or use the *Knock* spell to temporarily bypass a given lock. However, either of these methods only affect one lock, and multiple locks placed against a single block will function simultaneously (meaning if any lock on a block is closed, access is denied).
+Locks are a means of preventing access to a given container block (such as a chest or furnace). Placing a lock against such a container and closing it prevents anyone (including you) from accessing it. The lock can only be interacted with by its owner, but other players may use a crowbar to loudly remove a given lock at the expense of durability damage to the crowbar or use the [*Knock*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#web) spell to temporarily bypass a given lock. However, either of these methods only affect one lock, and multiple locks placed against a single block will function simultaneously (meaning if any lock on a block is closed, access is denied).
 
 Locks are available in a variety of qualities ranging from Simple to Superior, and the quality affects the likelihood that a crowbar attempt will open them. Therefore, the greater the quality, the more damage to a thief's crowbar.
 ## Inscribing Ink
