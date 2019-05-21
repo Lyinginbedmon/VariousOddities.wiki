@@ -1,3 +1,28 @@
+# Index
+* Details
+* Spells by Level
+* * Level 0 (aka cantrips)
+* * Level 1
+* * Level 2
+* * Level 3
+* * Level 4
+* * Level 5
+* * Level 6
+* * Level 7
+* * Level 8
+* * Level 9
+
+# Details
+Spells are distinguished by a variety of properties besides their actual effect. These properties include range, duration, whether they are dismissible or not, if they have an alternate effect, and their casting time.
+* **Casting Time:** How long a spell takes to be activated ("cast"), usually measured in seconds. This value is hidden on container items when the spell cannot presently be cast for whatever reason.
+* **Range:** How far from the caster the spell will target, typically ranging from several blocks to only the caster ("personal") to unlimited.
+* **Duration:** How long a spell will last once it is cast. Some spells are only active for an instant ("instantaneous"), others last for several seconds or minutes, some spells last indefinitely.
+* **Dismissible:** Dismissible spells can be cancelled before their duration expires ("dismissed").
+* **Alternate Effect:** If the spell has an alternate effect available, often meaning changing from a ranged effect to a localised effect near the caster. Standard or alternate effect is selected via the spell GUI opened by right-clicking the container item.
+
+Most details of a given spell are displayed in their description as well as their item tooltip.
+
+# Spells by Level
 ## Level 0
 ### Cure Minor Wounds
 * Conjuration (Healing)
