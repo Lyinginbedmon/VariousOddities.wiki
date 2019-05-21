@@ -1,16 +1,16 @@
 # Index
-* Details
-* Spells by Level
-* * Level 0 (aka cantrips)
-* * Level 1
-* * Level 2
-* * Level 3
-* * Level 4
-* * Level 5
-* * Level 6
-* * Level 7
-* * Level 8
-* * Level 9
+* [Details](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#details)
+* [Spells by Level](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#spells-by-level)
+* * [Level 0 (aka cantrips)](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-0)
+* * [Level 1](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-1)
+* * [Level 2](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-2)
+* * [Level 3](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-3)
+* * [Level 4](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-4)
+* * [Level 5](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-5)
+* * [Level 6](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-6)
+* * [Level 7](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-7)
+* * [Level 8](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-8)
+* * [Level 9](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-9)
 
 # Details
 Spells are distinguished by a variety of properties besides their actual effect. These properties include range, duration, whether they are dismissible or not, if they have an alternate effect, and their casting time.
