@@ -29,6 +29,11 @@ Most details of a given spell are displayed in their description as well as thei
 * **Duration:** Instantaneous
 
 Heals the target (or yourself, alternatively) for 1 point of damage. As this is a healing effect, it can be used to damage UNDEAD creatures.
+## Ray of Frost
+* Evocation (Cold)
+* **Duration:** Instantaneous
+
+Fires a ray of Cold that deals 1-3 damage to a struck creature and lightly freezes the struck position.
 ## Level 1
 ### Cure Light Wounds
 * Conjuration (Healing)
@@ -86,6 +91,11 @@ Immediately opens the target lock. If said lock is affected by one or more *Lock
 * **Duration:** Permanent
 
 Prevents any attempts to remove the target lock by force. Does not prevent interaction by the lock's owner.
+### Scorching Ray
+* Evocation (Fire)
+* **Duration:** Instantaneous
+
+Fires a ray of Fire energy that deals 4-24 damage to a struck creature.
 ### Silence
 * Illusion
 * **Duration:** 30 minutes (Dismissible)
@@ -134,6 +144,11 @@ Produces a small fireball which detonates violently on impact with a creature or
 * **Duration:** 20 minutes (Dismissible)
 
 Loads the target position's chunk regardless of player presence.
+### Searing Light
+* Evocation
+* **Duration:** Instantaneous
+
+Fires a ray of divine energy that affects struck creatures differently depending on their type. Undead receive 5-30 damage, golems receive 2-12 damage, all other creature types receive 2-16 damage.
 ### Slow
 * Transmutation
 * **Duration:** Instantaneous
@@ -206,6 +221,11 @@ Provides the caster with the Arcane Sight II status effect for 13 minutes. This 
 Afflicts the target region with the Anchored status effect, preventing teleportation or portal use out of the area. If the affected region is loaded while the spell is active, also prevents teleportation or portal usage that would cause creatures to enter it.
 
 **Note:** In the case of portals (such as Nether portals), this is calculated based on where the portal would place the creature, not necessarily where they actually appear. Nether portals target a position and then route to a portal in the vicinity of that position, so placing a *dimensional lock* directly infront of a given portal may not prevent its usage as one might expect.
+## Polar Ray
+* Evocation (Cold)
+* **Duration:** Instantaneous
+
+Fires a ray of intense Cold that deals 15-90 damage to a struck creature and freezes terrain around a struck position.
 ## Level 9
 ### Greater Living Terrain
 * Enchantment
