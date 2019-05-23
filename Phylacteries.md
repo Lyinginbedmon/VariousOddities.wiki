@@ -32,7 +32,7 @@ The behaviour of a phylactery can be further refined by adding additional tags w
 
 As they exist purely in NBT data without an actual item to operate from, phylacteries are updated remotely by the server according to their context and the settings in the config. Each context can be disabled in the config to refine phylactery behaviour and reduce server load.
 * **Players**
-* * Phylacteries within a player's immediate inventory are updated every tick, as well as whilst in their ender chest inventory or any carried satchels.
+* * Phylacteries within a player's immediate inventory (hotbar, main inventory, offhand, and armour slots) are updated every tick, as well as whilst in their ender chest inventory or any carried satchels.
 * **Item entities**
 * * Phylacteries on the ground will never despawn and are immune to most forms of destruction save for lava and falling into the void. Phylacteries also update normally whilst placed in item frames, though they do not share their invulnerability with the frame. They update every tick, as with players.
 * **Containers**
