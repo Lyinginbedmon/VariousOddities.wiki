@@ -15,6 +15,7 @@
 * * [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#supertypes)
 * * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#subtypes)
 * * [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#customising)
+* [Phylacteries](https://github.com/Lyinginbedmon/VariousOddities/wiki/Phylacteries)
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
 **Misc**
