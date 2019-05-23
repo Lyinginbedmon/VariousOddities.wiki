@@ -26,7 +26,7 @@ The behaviour of a phylactery can be further refined by adding additional tags w
 * * By default, phylacteries without this tag affect a 3 block radius.
 * **LastSpawn** (long)
 * * The point in time when the phylactery most recently became able to spawn more creatures. This is usually set and updated automatically by the system, but freshly spawned-in phylacteries have this set to the current world time.
-* * Because this value is based on the total ticks in the world, phylacteries that are unable to update for protracted periods of time are still aware of how long it has been once they are able to update again (meaning a phylactery that spends an hour in unloaded chunks still counts that time towards its spawning duration).
+* * Because this value is based on the total ticks in the world, instead of using an internal timer, phylacteries that are unable to update for protracted periods of time are still aware of how long it has been once they are able to update again (meaning a phylactery that spends an hour in unloaded chunks still counts that time towards its spawning duration).
 
 # Updating
 
@@ -36,4 +36,4 @@ As they exist purely in NBT data without an actual item to operate from, phylact
 * **Item entities**
 * * Phylacteries on the ground will never despawn and are immune to most forms of destruction save for lava and falling into the void. Phylacteries also update normally whilst placed in item frames, though they do not share their invulnerability with the frame. They update every tick, as with players.
 * **Containers**
-* * Phylacteries in most inventories will update irregularly. Every few minutes (the precise rate is configurable in the config), the system scans all loaded tile entities for phylacteries and notes all those that exist. It then proceeds to update those phylacteries every tick until it fails to find them or the next scan occurs. Additionally, phylacteries inside containers opened by players and in chunks as they are loaded are also added to the list for updating, and phylacteries in chunks as they unload are removed automatically.
+* * Phylacteries in most inventories will update irregularly. Every few minutes (the precise rate is configurable in the config), the system scans all loaded tile entities for phylacteries and notes all those that exist. It then proceeds to update those phylacteries every tick until it fails to find them or the next scan occurs. Additionally, phylacteries inside containers opened by players and in chunks as they are loaded are also added to the list for updating.
