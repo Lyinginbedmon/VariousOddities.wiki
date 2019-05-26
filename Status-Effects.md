@@ -1,5 +1,8 @@
 _Various Oddities_ implements a variety of status effects, both to implement new functions and to bridge the gap between early-game and late-game effects.
 
+# Anchored
+The Anchored effect (obtained from the *Dimensional Lock* and *Dimensional Anchor* sights) prevents players and other creatures from teleporting (such as via ender pearls) as well as from using any form of portal to change dimension. It does not prevent respawning should they die in a dimension other than the overworld.
+
 # Arcane Sight
 The Arcane Sight effect (obtained from the *Arcane Sight* and *Greater Arcane Sight* spells) enables players to see the spell objects of ongoing spells. Arcane Sight II also allows players to see which spell a given object is producing. By default, only the owner of a given spell object can see it and the spell it contains.
 
