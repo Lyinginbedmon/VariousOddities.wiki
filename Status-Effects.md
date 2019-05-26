@@ -27,5 +27,8 @@ These effects provide 20% reduction of the relevant damage type per level to the
 # Revealed
 Revealed functions like a low-grade equivalent of the vanilla Glowing effect, by making the target visible with a highlight regardless of efforts to conceal themselves (though not through terrain). However, it is specific as to which players are able to perceive the highlight effect, usually only the player who applied the effect to the target, preventing universal discovery of concealed creatures.
 
+# Silenced
+Silenced prevents the sending of messages in chat as well as the casting of spells with Verbal components.
+
 # Swim Boost
 Swim Boost functions identically to Speed, except it is significantly more powerful and only functions whilst the user is in water.
