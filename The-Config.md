@@ -1,6 +1,7 @@
 The *Various Oddities* config is broken into sections for ease of navigation.
 
 # General
+These settings relate to a few minor or utility functions, as well as specific options for blocks and items.
 
 # Client
 
