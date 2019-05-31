@@ -23,4 +23,4 @@
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
 * * [Loot](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating#loot)
 * [Commands](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands)
-* The Config
+* [The Config](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config)
