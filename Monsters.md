@@ -16,7 +16,7 @@ Monsters are creatures that typically spawn in darkened areas and are usually ho
 * [Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Scorpion)
 * [Giant Scorpion](https://github.com/Lyinginbedmon/VariousOddities/wiki/Giant-Scorpion)
 * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
-* Tyrannosaurus
+* [Tyrannosaurus](https://github.com/Lyinginbedmon/VariousOddities/wiki/Tyrannosaurus)
 * [Uberwidren](https://github.com/Lyinginbedmon/VariousOddities/wiki/Uberwidren)
 * Velociraptor
 * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
