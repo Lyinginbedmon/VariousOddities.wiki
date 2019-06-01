@@ -10,7 +10,7 @@ The Tyrannosaurus is the second boss mob to be included in *Various Oddities* an
 * CR 8
 
 # **Spawning**
-Tyrannosaurs do not spawn naturally and can only be summoned using commands or spawn eggs.
+By default, tyrannosaurs do not spawn naturally, though they can be made to spawn anywhere by editing the config.
 
 ## **Breeding**
 As a boss mob, tyrannosaurs cannot be bred.
