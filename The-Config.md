@@ -60,6 +60,23 @@ These settings control various aspects of [the magic system](https://github.com/
 # Mobs
 These settings include the optional AI of different oddities as well as their spawn settings.
 
+* Oddity default AI - (default: true) If this is set to false, no oddities will be allowed their optional AI behaviours, which typically include hostilities and actions that damage terrain or items. If this is set to true, further refinement can be made in the individual settings.
+* Individual Oddity AI - Contains a list of all oddities and whether their optional AI behaviours are enabled. Overridden by the default AI option above.
+
+## Boss Settings
+### The Uberwidren
+* Damage soft cap - (default: 20) Damage beyond this value to the Uberwidren is reduced by 90%. For instance, if this value is 20 and an attack would deal 50 damage to the Uberwidren, it instead only takes 23 damage (20 + (50 - 20) x 10%).
+* Damage hard cap - (default: 50) Damage beyond this value to the Uberwidren is completely discarded. This cap is calculated after the soft cap calculation. Setting this to a value lower than the soft cap disables the soft cap, whilst setting it to 0 prevents any damage from affecting the Uberwidren.
+
+## Spawn Settings
+* Spawn Oddities naturally - (default: true) Allows oddities to spawn in the world without the use of commands or eggs. Further refinement can be made in the individual spawn settings.
+* Giant Crab minimum water depth - (default: 5) The minimum number of vertical blocks of water needed for the Giant Crab to spawn in a given body of water. Setting this to 0 will prevent them from spawning at all, as they are a water creature and therefore require water to spawn.
+* Mimic spawn frequency - (default: 40) The likelihood that a given mob spawner event will convert a nearby chest into a mimic. The higher the number, the less likely a mimic will be created. For instance, a value of 2 will mean roughly half of all mob spawner cycles could create a mimic. These odds are tested for every mob that would be spawned.
+* Mimic spawn range - (default: 4) The maximum range from a mob spawner a chest can be turned into a mimic.
+* Biome settings - A list of all oddities and the biomes they can spawn in.
+* Spawn weight settings - A list of all oddities and the odds of them spawning in corresponding biome in Biome Settings.
+* Group spawn size settings - A list of all oddities and the number that will appear per-spawn in the corresponding biome in Biome Settings.
+
 # Phylacteries
 These settings relate to [the phylactery system](https://github.com/Lyinginbedmon/VariousOddities/wiki/Phylacteries).
 
