@@ -1,4 +1,10 @@
 The *Various Oddities* config is broken into sections for ease of navigation.
+* [General](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#general)
+* [Client](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#client)
+* [Creature types](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#creature-types)
+* [Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#magic)
+* [Mobs](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#mobs)
+* [Phylacteries](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config#phylacteries)
 
 # General
 These settings relate to a few minor or utility functions, as well as specific options for blocks and items.
