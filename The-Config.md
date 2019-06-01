@@ -46,8 +46,20 @@ These settings relate to [the creature types system](https://github.com/Lyinginb
 # Magic
 These settings control various aspects of [the magic system](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic).
 
+* Enable Inscribing - (default: true) Allows players to inscribe scrolls by hand or via the inscribing table. Disabling this prevents players from obtaining scrolls except through loot, though it does not prevent crafting the inscribing table (only using it).
+* Forbidden Spells - (default: blank) The names of specific spells can be added here to remove them from the registry and prevent their use.
+* Maximum spell level - (default: 9) Defines the highest spell level that can be registered. Lowering this causes more powerful spells to be unavailable, setting it to -1 prevents any spells from registering.
+* Minimum spell level - (default: 0) Defines the lowest spell level that can be registered. Raising this increases the average power of the spell system by removing weaker spells.
+
 # Mobs
 These settings include the optional AI of different oddities as well as their spawn settings.
 
 # Phylacteries
 These settings relate to [the phylactery system](https://github.com/Lyinginbedmon/VariousOddities/wiki/Phylacteries).
+
+* Enabled - (default: true) Setting this to false completely disables the phylactery system
+* Containers - (default: true) This option allows phylacteries to update inside of container blocks, like chests. Spawned mobs will spawn in the vicinity of the block the phylactery is in.
+* Items - (default: true) This option allows phylacteries to update when on the ground or in item frames. Spawned mobs will spawn in the vicinity of the block the item or frame is in.
+* Players - (default: true) This option allows phylacteries to update whilst carried in the player's inventory (main, armour, or ender chest). Spawned mobs will spawn in the vicinity of the block the player is in.
+* Container update rate - (default: 3600) Controls how frequently the phylactery system will scan the world for loaded tile entities containing phylacteries.
+* Prevent Eating - (default: true) Prevents players from eating phylactery items made from food, causing them to instead drop the item and experience several negative status effects.
