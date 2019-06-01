@@ -43,6 +43,12 @@ These settings affect several cosmetics on the client-side, with no impact to se
 # Creature Types
 These settings relate to [the creature types system](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types).
 
+* Group Effects - (default: true) Allows a creature's assigned types to affect gameplay. Disabling this causes creature types to be purely roleplay.
+* Mob groups - Contains a map of creature types to all the mobs within them. Altering these entries adds/removes the corresponding types from the affected mobs.
+* Player groups - Contains a map of creature types to player usernames. Functions identically to mob groups, but specific to players.
+* Zombie mobs - A list of mobs that are considered to be zombies. These creatures are made to attack non-Undead humanoids and golems.
+* Zombie food - A list of mobs that zombie mobs will attack in addition to their usual targets. This is usually (but not always) mobs that can be converted into zombies.
+
 # Magic
 These settings control various aspects of [the magic system](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic).
 
