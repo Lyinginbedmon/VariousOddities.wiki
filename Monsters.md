@@ -7,7 +7,7 @@ Monsters are creatures that typically spawn in darkened areas and are usually ho
 * [Floating Skull](https://github.com/Lyinginbedmon/VariousOddities/wiki/Floating-Skull)
 * Giant Zombie
 * [Goblin](https://github.com/Lyinginbedmon/VariousOddities/wiki/Goblin)
-* Megaraptor
+* [Megaraptor](https://github.com/Lyinginbedmon/VariousOddities/wiki/Megaraptor)
 * [Mimic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mimic)
 * [Nether Golem](https://github.com/Lyinginbedmon/VariousOddities/wiki/Nether-Golem)
 * [Ogre](https://github.com/Lyinginbedmon/VariousOddities/wiki/Ogre)
@@ -18,5 +18,5 @@ Monsters are creatures that typically spawn in darkened areas and are usually ho
 * [Troll](https://github.com/Lyinginbedmon/VariousOddities/wiki/Troll)
 * [Tyrannosaurus](https://github.com/Lyinginbedmon/VariousOddities/wiki/Tyrannosaurus)
 * [Uberwidren](https://github.com/Lyinginbedmon/VariousOddities/wiki/Uberwidren)
-* Velociraptor
+* [Velociraptor](https://github.com/Lyinginbedmon/VariousOddities/wiki/Velociraptor)
 * [Zombie Kobold](https://github.com/Lyinginbedmon/VariousOddities/wiki/Zombie-Kobold)
