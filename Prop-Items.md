@@ -6,4 +6,4 @@ This walking stick has a (non-functional) torch atop it, in keeping with the bel
 ## Pride Flag
 These flags come in nine varieties and deal 0 damage when swung regardless of the wielder's status effects, enchantments, or such. They are held by kobolds during the month of June, to celebrate Pride Month.
 ## Tortoise Shell
-This broad hat obscures the wearer's face and seems to be made from the shell of an unknown creature. It is the default helmet item of the Tortoise faction of the Lim.
+This broad hat includes a veil that obscures the wearer's face and seems to be made from the shell of an unknown creature. It is the default helmet item of the Tortoise faction of the Lim.
