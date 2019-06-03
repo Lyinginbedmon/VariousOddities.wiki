@@ -1,4 +1,3 @@
-# Categories
 Items in _Various Oddities_ are broken down into one of eight groups:
 * Creative items, which are intended for utility and map-making
 * [Prop items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Prop-Items), which are used for purely visual purposes
