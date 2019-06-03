@@ -1,3 +1,4 @@
+These items are generally purely decorative, cannot be crafted, and do not appear in the Creative menu.
 ## Hare Mask
 This face mask obscures the wearer's face and grants the mighty benefit of a pair of dark metal rabbit ears. It is the default helmet item of the Hare faction of the Lim.
 ## Lim Merchant Staff
