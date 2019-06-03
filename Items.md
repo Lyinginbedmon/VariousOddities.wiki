@@ -1,7 +1,7 @@
 # Categories
 Items in _Various Oddities_ are broken down into one of eight groups:
 * Creative items, which are intended for utility and map-making
-* Prop items, which are used for purely visual purposes
+* [Prop items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Prop-Items), which are used for purely visual purposes
 * Loot items, which are dropped by mobs
 * Mundane items, which are non-magical items which can be crafted by the player
 * [Minor magic items](https://github.com/Lyinginbedmon/VariousOddities/wiki/Minor-Magic-Items), which provide low-grade benefits or abilities for early-game play
