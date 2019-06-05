@@ -218,6 +218,11 @@ Reverts a petrified creature to their natural state.
 
 Creates a resilient wall of Conjured Iron blocks focused on the target position. These blocks do not vanish but can be mined.
 ## Level 7
+### Forcecage
+* Evocation (Force)
+* **Duration:** 23 hours (Dismissable)
+
+Creates a nigh-indestructible enclosure with bars of pure force around the target point. Optionally, the size of the enclosure can be drastically reduced in exchange for rendering its walls completely solid.
 ### Greater Arcane Sight
 * Divination
 * **Duration:** Instantaneous
