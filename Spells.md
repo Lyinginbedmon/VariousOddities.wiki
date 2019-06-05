@@ -223,6 +223,12 @@ Creates a resilient wall of Conjured Iron blocks focused on the target position.
 * **Duration:** Instantaneous
 
 Provides the caster with the Arcane Sight II status effect for 13 minutes. This allows them to identify ongoing spell objects, as well as the active spell within them.
+
+### Statue
+* Transmutation
+* **Duration:** 13 hours (Dismissable)
+
+Converts the target or caster into a highly durable statue whenever they are not sneaking.
 ## Level 8
 ### Dimensional Lock
 * Abjuration
