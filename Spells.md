@@ -192,6 +192,11 @@ Creates a wall (or ring, alternatively) of mundane stone blocks. These blocks do
 * **Duration:** Instantaneous
 
 Fires a beam that destroys up to 27 blocks upon contact with solid matter, or deals between 22-132 damage to the first creature it strikes. Creatures killed by this spell leave behind a small pile of dust, but no loot drops.
+### Flesh to Stone
+* Transmutation
+* **Duration:** 15 minutes
+
+Petrifies a target creature.
 ### Greater Dispel Magic
 * Abjuration
 * **Duration:** Instantaneous
@@ -202,6 +207,11 @@ As *Dispel Magic*, but with much greater odds of success.
 * **Duration:** 1 hour (Dismissible)
 
 Loads all chunks in a 3x3 area around the target position regardless of player presence.
+### Stone to Flesh
+* Transmutation
+* **Duration:** Instantaneous
+
+Reverts a petrified creature to their natural state.
 ### Wall of Iron
 * Conjuration
 * **Duration:** Instantaneous
