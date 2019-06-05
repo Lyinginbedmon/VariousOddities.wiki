@@ -229,6 +229,11 @@ Provides the caster with the Arcane Sight II status effect for 13 minutes. This 
 * **Duration:** 13 hours (Dismissable)
 
 Converts the target or caster into a highly durable statue whenever they are not sneaking.
+### Word of Blindness
+* Enchantment (Mind-Affecting)
+* **Duration:** Instantaneous
+
+You utter a single word of mystic power that blinds a nearby creature that hears it, potentially permanently.
 ## Level 8
 ### Dimensional Lock
 * Abjuration
@@ -242,9 +247,19 @@ Afflicts the target region with the Anchored status effect, preventing teleporta
 * **Duration:** Instantaneous
 
 Fires a ray of intense Cold that deals 15-90 damage to a struck creature and freezes terrain around a struck position.
+### Word of Stunning
+* Enchantment (Mind-Affecting)
+* **Duration:** Instantaneous
+
+You utter a single word of mystic power that temporarily stuns a creature that hears it, causing them to drop their held items.
 ## Level 9
 ### Greater Living Terrain
 * Enchantment
 * **Duration:** 24 hours (Dismissible)
 
 Loads all chunks in a 5x5 area around the target position regardless of player presence.
+### Word of Death
+* Enchantment (Mind-Affecting)
+* **Duration:** Instantaneous
+
+You utter a single word of mystic power that snuffs out the life of a single creature that hears it.
