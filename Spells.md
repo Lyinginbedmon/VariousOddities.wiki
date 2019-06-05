@@ -223,7 +223,11 @@ Creates a resilient wall of Conjured Iron blocks focused on the target position.
 * **Duration:** Instantaneous
 
 Provides the caster with the Arcane Sight II status effect for 13 minutes. This allows them to identify ongoing spell objects, as well as the active spell within them.
+### Repulsion
+* Abjuration
+* **Duration:** 78 seconds (Dismissable)
 
+Creates a broad field that prevents creatures from approaching closer to you.
 ### Statue
 * Transmutation
 * **Duration:** 13 hours (Dismissable)
