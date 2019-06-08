@@ -180,7 +180,7 @@ Paralyses any target creature with Slowness 5 for 54 seconds.
 * Conjuration
 * **Duration:** Instantaneous
 
-Teleports the caster and all allies within arm's reach to wherever the caster is looking up to 64 blocks away. Alternatively, teleports them to the precise co-ordinates given up to 900 miles away. There is a small chance of landing off-target, and an even smaller chance of taking damage during the teleport process.
+Teleports the caster and all allies within arm's reach to wherever the caster is looking up to 64 blocks away. Alternatively, teleports them to the precise co-ordinates given up to 900 miles away. There is a small chance of landing off-target, and an even smaller chance of taking damage during the teleport process. Attempts to teleport into solid matter will randomly shift the destination point until it finds a safe landing zone nearby, but this is not guaranteed to succeed.
 ### Wall of Force
 * Evocation (Force)
 * **Duration:** 54 seconds (Dismissible)
