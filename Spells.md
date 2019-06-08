@@ -266,7 +266,7 @@ You utter a single word of mystic power that blinds a nearby creature that hears
 Afflicts the target region with the Anchored status effect, preventing teleportation or portal use out of the area. If the affected region is loaded while the spell is active, also prevents teleportation or portal usage that would cause creatures to enter it.
 
 **Note:** In the case of portals (such as Nether portals), this is calculated based on where the portal would place the creature, not necessarily where they actually appear. Nether portals target a position and then route to a portal in the vicinity of that position, so placing a *dimensional lock* directly infront of a given portal may not prevent its usage as one might expect.
-## Polar Ray
+### Polar Ray
 * Evocation (Cold)
 * **Duration:** Instantaneous
 
