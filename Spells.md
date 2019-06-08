@@ -176,6 +176,11 @@ Creates a resilient wall (or hemisphere, alternatively) of Conjured Ice blocks f
 * **Duration:** Instantaneous
 
 Paralyses any target creature with Slowness 5 for 54 seconds.
+### Teleport
+* Conjuration
+* **Duration:** Instantaneous
+
+Teleports the caster and all allies within arm's reach to wherever the caster is looking up to 64 blocks away. Alternatively, teleports them to the precise co-ordinates given up to 900 miles away. There is a small chance of landing off-target, and an even smaller chance of taking damage during the teleport process.
 ### Wall of Force
 * Evocation (Force)
 * **Duration:** 54 seconds (Dismissible)
@@ -228,6 +233,11 @@ Creates a nigh-indestructible enclosure with bars of pure force around the targe
 * **Duration:** Instantaneous
 
 Provides the caster with the Arcane Sight II status effect for 13 minutes. This allows them to identify ongoing spell objects, as well as the active spell within them.
+### Greater Teleport
+* Conjuration
+* **Duration:** Instantaneous
+
+As *teleport*, but there is no chance of landing off-target or taking damage. Additionally, the standard mode travels up to 128 blocks, and the alternate mode travels up to 1300 miles.
 ### Repulsion
 * Abjuration
 * **Duration:** 78 seconds (Dismissable)
@@ -238,6 +248,11 @@ Creates a broad field that prevents creatures from approaching closer to you.
 * **Duration:** 13 hours (Dismissable)
 
 Converts the target or caster into a highly durable statue whenever they are not sneaking.
+### Teleport Object
+* Conjuration
+* **Duration:** Instantaneous
+
+Similar to *teleport* except that it teleports a single block the caster is looking at instead of any entities, up to 1300 miles away. Alternatively, shunts the target block to a different plane of existence where it cannot be accessed by any means, and where it remains until the spell is dispelled.
 ### Word of Blindness
 * Enchantment (Mind-Affecting)
 * **Duration:** Instantaneous
