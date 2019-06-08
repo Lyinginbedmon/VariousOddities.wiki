@@ -32,7 +32,7 @@ A spell list is a non-craftable item that functions similar to a spellbook, with
 
 The spells refreshed in a spell list are controlled by its SpellList data tag, which functions identically to the ContainedSpells tag of other items. Additionally, spell lists have two specific boolean tags: RefreshOnPickup and BindOnPickup.
 * RefreshOnPickup, if set to true, causes the spell list to immediately refresh its contents (as when sleeping) when it is first picked up by a player.
-* BindOnPickup similar sets an Owner tag within the item when it is first picked up, preventing any other players from casting spells from the spell list. Additionally, spell lists owned by one player will not refresh when they are held by another that sleeps.
+* BindOnPickup similarly sets an Owner tag within the item when it is first picked up, preventing any other players from casting spells from the spell list. Additionally, spell lists owned by one player will not refresh when they are held by another that sleeps.
 
 ## Wands
 Wands are a more durable form of spellcasting than scrolls, being able to cast their contained spells fifty (50) times before breaking. However, they can only ever contain a single spell and its power is limited to lower-tiers (unless NBT data is used to modify their contents). Wands cannot currently be crafted, but can occur as loot.
