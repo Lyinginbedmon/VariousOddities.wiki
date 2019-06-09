@@ -223,6 +223,11 @@ Reverts a petrified creature to their natural state.
 
 Creates a resilient wall of Conjured Iron blocks focused on the target position. These blocks do not vanish but can be mined.
 ## Level 7
+### Finger of Death
+* Necromancy (Death)
+* **Duration:** Instantaneous
+
+Instantly slays the target creature, with a 5% chance that they instead take 16-31 damage.
 ### Forcecage
 * Evocation (Force)
 * **Duration:** 23 hours (Dismissable)
