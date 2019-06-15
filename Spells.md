@@ -12,13 +12,15 @@
 * * [Level 8](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-8)
 * * [Level 9](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-9)
 
-# Details
+# Anatomy of a Spell
 Spells are distinguished by a variety of properties besides their actual effect. These properties include range, duration, whether they are dismissible or not, if they have an alternate effect, and their casting time.
+* **Level:** A spell's level gives a rough measurement of how powerful it is. A player must have a caster level of -1 or at least (spell level x 2) - 1 to be able to cast a spell of that level.
 * **Casting Time:** How long a spell takes to be activated ("cast"), usually measured in seconds. This value is hidden on container items when the spell cannot presently be cast for whatever reason.
 * **Range:** How far from the caster the spell will target, typically ranging from several blocks to only the caster ("personal") to unlimited.
 * **Duration:** How long a spell will last once it is cast. Some spells are only active for an instant ("instantaneous"), others last for several seconds or minutes, some spells last indefinitely.
 * **Dismissible:** Dismissible spells can be cancelled before their duration expires ("dismissed").
 * **Alternate Effect:** If the spell has an alternate effect available, often meaning changing from a ranged effect to a localised effect near the caster. Standard or alternate effect is selected via the spell GUI opened by right-clicking the container item.
+* **Components:** All spells have a number of requirements to cast them, these are called "components". Components may be the capacity to speak, to make gestures, certain ingredient items in your inventory, or a specific focus item on your hotbar.
 
 Most details of a given spell are displayed in their description as well as their item tooltip.
 
