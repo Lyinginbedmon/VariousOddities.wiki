@@ -1,4 +1,9 @@
-# /biomequery
+* biomequery
+* caster
+* journal
+* types
+
+## /biomequery
 * `/biomequery <biomes> <count/here/source namespace>`
 * `/biomequery <spawns> <biome namespace>`
 
@@ -14,7 +19,28 @@ The biomequery command is a utility command used when setting up natural spawn c
 * /biomequery spawns biomesoplenty:bayou
 * * Returns a list of mobs, grouped by their creature type, that will spawn in the Biomes O' Plenty bayou biome (provided Biomes O' Plenty is installed), along with their individual spawn weights
 
-# /journal
+## /caster
+* `/caster <add> [username or selector] <value>`
+* `/caster <read> [username or selector]`
+* `/caster <remove> [username or selector] <value>`
+* `/caster <reset> [username or selector]`
+* `/caster <set> [username or selector] <value>`
+
+Used to adjust the caster level of a given player. By default this value is -1, values of 0 or higher will affect the highest level of spell that the associated player can cast. The remove variant cannot reduce caster level below 0, but reset returns it to -1.
+
+**Examples:**
+* /caster read
+* * Returns the caster level of the command sender.
+* /caster set @a[m=0] 4
+* * Sets the caster level of all Survival-mode players to 4.
+* /caster add Lyinginbedmon 1
+* * Increments the caster level of Lyinginbedmon by 1.
+* /caster remove Grum 36
+* * Decrements the caster level of Grum by 36, to a minimum of 0.
+* /caster reset @a
+* * Resets the caster level of all players to -1.
+
+## /journal
 * `/journal <add> [username] <entry>`
 * `/journal <clear> [username]`
 * `/journal <list> [username]`
@@ -32,7 +58,7 @@ The journal command is used to alter and view a player's Adventurer's Journal da
 * /journal remove varodd:kobold
 * * Removes the Kobold's entry from your own journal
 
-# /types
+## /types
 * `/types <add> <username or mob namespace> <mob type>`
 * `/types <clear> <username or mob namespace>`
 * `/types <define> <mob type>`
