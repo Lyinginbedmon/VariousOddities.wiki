@@ -1,8 +1,9 @@
-* biomequery
-* caster
-* journal
-* types
+* [biomequery](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#biomequery)
+* [caster](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#caster)
+* [journal](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#journal)
+* [types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#types)
 
+# Commands
 ## /biomequery
 * `/biomequery <biomes> <count/here/source namespace>`
 * `/biomequery <spawns> <biome namespace>`
