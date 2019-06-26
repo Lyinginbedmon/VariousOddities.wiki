@@ -1,3 +1,4 @@
+Game rules are similar to config settings, but can be adjusted in-game using the /gamerule command as necessary, including by command blocks.
 # initialCasterLevel
 **Default:** -1
 
