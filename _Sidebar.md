@@ -22,6 +22,7 @@
 * [Blocks](https://github.com/Lyinginbedmon/VariousOddities/wiki/Blocks)
 * [Challenge Rating](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating)
 * * [Loot](https://github.com/Lyinginbedmon/VariousOddities/wiki/Challenge-Rating#loot)
+* [Corpses](https://github.com/Lyinginbedmon/VariousOddities/wiki/Corpses)
 * [Commands](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands)
 * * [Game Rules](https://github.com/Lyinginbedmon/VariousOddities/wiki/Game-Rules)
 * [The Config](https://github.com/Lyinginbedmon/VariousOddities/wiki/The-Config)
