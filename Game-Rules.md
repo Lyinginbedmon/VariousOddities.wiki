@@ -12,6 +12,6 @@ Causes corpses to spawn from entities regardless of whether they have any drops.
 
 Causes corpses to spawn from entities when their death results in item drops (including players), capturing up to 45 stacks of items and storing them inside the resulting corpse.
 # corpseLootTable
-**Default:** Blank
+**Default:** empty
 
 Adds loot from the given table to the contents of all corpses, regardless of source or type.
