@@ -1,6 +1,6 @@
 Corpses can be considered *Various Oddities*' own death chest solution. In the future, corpses will be involved with resurrection and necromancy effects.
 
-Unlike most modded death chests, corpses are entities that can be shoved around and damaged. They can however hold up to 45 stacks of items and will retain some details of the cause of death. When the corpse despawns after 5 minutes, any items contained within are dropped into the world as normal.
+Unlike most modded death chests, corpses are entities that can be shoved around and damaged. They can however hold up to 45 stacks of items and will retain some details of the cause of death. If a given death would drop more than 45 items, any remaining items are dropped into the world as normal. When the corpse despawns after 5 minutes or is destroyed by any means, any items contained within are dropped.
 
 Corpses appear as a deceased mob, either a creature or player, and are created when any non-UNDEAD mob dies. The corpses of players will immediately despawn if the corresponding player respawns, provided there are no items in them. Otherwise, damage to a corpse will accelerate the despawn timer proportional to the amount of damage dealt.
 
