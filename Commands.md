@@ -27,7 +27,7 @@ The biomequery command is a utility command used when setting up natural spawn c
 * `/caster <reset> [username or selector]`
 * `/caster <set> [username or selector] <value>`
 
-Used to adjust the caster level of a given player. By default this value is -1, values of 0 or higher will affect the highest level of spell that the associated player can cast. The remove variant cannot reduce caster level below 0, but reset returns it to -1.
+Used to adjust the caster level of a given player. By default this level is set to the initialCasterLevel gamerule (-1 by default), values of 0 or higher will affect the highest level of spell that the associated player can cast. The remove variant cannot reduce caster level below 0, but reset returns it to the initialCasterLevel setting.
 
 **Examples:**
 * /caster read
@@ -39,7 +39,7 @@ Used to adjust the caster level of a given player. By default this value is -1, 
 * /caster remove Grum 36
 * * Decrements the caster level of Grum by 36, to a minimum of 0.
 * /caster reset @a
-* * Resets the caster level of all players to -1.
+* * Resets the caster level of all players to the initialCasterLevel setting.
 
 ## /journal
 * `/journal <add> [username] <entry>`
