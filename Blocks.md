@@ -6,6 +6,10 @@ Entities partially or fully immersed in acid will take acid damage, causing thei
 The Alchemical Centrifuge is a peculiar container block used to help automate the production of alchemical vials like antitoxin, alchemist's fire, and vial of acid. When unshaken solutions are placed in it with a heated cauldron beneath, it will spin them until either the cauldron runs out of steam or it no more shaking is needed.
 
 It can be fed by hand or with a hopper and extracted from as well, though extraction requires removing the cauldron underneath, unless a non-vanilla means of interaction is used.
+## Big Locks
+Big locks can be made in stone, iron, gold, or diamond forms and are significantly more durable than their base material counterparts. When placed, they can be right-clicked with any item to set it as their key. Afterwards, right-clicking with any identical item inserts it into the lock, causing it to emit a redstone signal. The lock can be right-clicked again to retrieve the key and deactivate the redstone signal.
+## Brazier
+A brazier is a large decorative block that can be used for lighting. Right-clicking it with either flint & steel or a fire charge will ignite it, whereas doing so with a water bucket will extinguish it, emitting a block update in both cases. Additionally, braziers can self-ignite if the blocks around them are on fire and self-extinguish if water is above them.
 ## Conjured Ice
 Conjured Ice is created by the [*Wall of Ice*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#wall-of-ice) spell and is similar in durability to vanilla stone despite its translucence. Moreover, it cannot be obtained using Silk Touch, is unaffected by pistons, and if broken leaves behind a temporary cloud of freezing cold air. It can also be melted using sufficient volumes of light, but does not create water when melted.
 ## Conjured Iron
@@ -32,3 +36,5 @@ Locks are a means of preventing access to a given container block (such as a che
 Locks are available in a variety of qualities ranging from Simple to Superior, and the quality affects the likelihood that a crowbar attempt will open them. Therefore, the greater the quality, the more damage to a thief's crowbar.
 ## Inscribing Ink
 Inscribing Ink of all colours can be placed in the world identically to redstone dust and, in addition to aesthetic purposes, is necessary for the circle family of spells.
+## Sconce
+A sconce is a decorative block that can be used for lighting. When right-clicked with a torch, it emits light as well as a comparator signal of 1. The torch can be retrieved from the sconce by right-clicking, extinguishing the light.
