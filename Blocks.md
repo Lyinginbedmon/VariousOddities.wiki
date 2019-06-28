@@ -18,6 +18,8 @@ Conjured Iron is created by the [*Wall of Iron*](https://github.com/Lyinginbedmo
 Conjured Web is created by the [*Web*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#web) spell and is significantly less durable and more flammable than vanilla webs. It cannot be obtained using Silk Touch or shears, but can be affected by pistons.
 ## Immovable Rod
 The Immovable Rod is a magical block that resists movement or destruction by any means. It can be retrieved by sneaking and right-clicking, depositing itself directly into your inventory. It also serves as a ladder, allowing a pair of rods to serve as an endless staircase.
+## Inscribing Ink
+Inscribing Ink of all colours can be placed in the world identically to redstone dust and, in addition to aesthetic purposes, is necessary for the circle family of spells.
 ## Inscribing Table
 The Inscribing Table is used in the production of magic scrolls, much like the hand inscribing method. Unlike hand inscribing, the inscribing table retains its inventory and can be fed with hoppers and such, easing automation, and also contains a slot for a reference item which will automatically enter the corresponding ink combination.
 
@@ -34,7 +36,5 @@ The Lantern of Revealing is a magical block identical in function to a mundane l
 Locks are a means of preventing access to a given container block (such as a chest or furnace). Placing a lock against such a container and closing it prevents anyone (including you) from accessing it. The lock can only be interacted with by its owner, but other players may use a crowbar to loudly remove a given lock at the expense of durability damage to the crowbar or use the [*Knock*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#web) spell to temporarily bypass a given lock. However, either of these methods only affect one lock, and multiple locks placed against a single block will function simultaneously (meaning if any lock on a block is closed, access is denied).
 
 Locks are available in a variety of qualities ranging from Simple to Superior, and the quality affects the likelihood that a crowbar attempt will open them. Therefore, the greater the quality, the more damage to a thief's crowbar.
-## Inscribing Ink
-Inscribing Ink of all colours can be placed in the world identically to redstone dust and, in addition to aesthetic purposes, is necessary for the circle family of spells.
 ## Sconce
 A sconce is a decorative block that can be used for lighting. When right-clicked with a torch, it emits light as well as a comparator signal of 1. The torch can be retrieved from the sconce by right-clicking, extinguishing the light.
