@@ -7,6 +7,10 @@ The Alchemical Centrifuge is a peculiar container block used to help automate th
 
 It can be fed by hand or with a hopper and extracted from as well, though extraction requires removing the cauldron underneath, unless a non-vanilla means of interaction is used.
 ## Big Locks
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=yp3jbhhvGFU
+" target="_blank"><img src="http://img.youtube.com/vi/yp3jbhhvGFU/0.jpg" 
+alt="Codex - Big Lock" width="240" height="180" border="10" /></a>
+
 Big locks can be made in stone, iron, gold, or diamond forms and are significantly more durable than their base material counterparts. When placed, they can be right-clicked with any item to set it as their key. Afterwards, right-clicking with any identical item inserts it into the lock, causing it to emit a redstone signal. The lock can be right-clicked again to retrieve the key and deactivate the redstone signal.
 ## Brazier
 A brazier is a large decorative block that can be used for lighting. Right-clicking it with either flint & steel or a fire charge will ignite it, whereas doing so with a water bucket will extinguish it, emitting a block update in both cases. Additionally, braziers can self-ignite if the blocks around them are on fire and self-extinguish if water is above them.
