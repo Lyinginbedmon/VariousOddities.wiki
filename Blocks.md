@@ -20,6 +20,12 @@ Conjured Ice is created by the [*Wall of Ice*](https://github.com/Lyinginbedmon/
 Conjured Iron is created by the [*Wall of Iron*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#wall-of-iron) spell and is identical in durability to vanilla blocks of iron. It cannot be obtained using Silk Touch, is unaffected by pistons, and drops Iron Chunks when broken. These chunks can be smelted into iron ingots, and each block drops 1-4 chunks. This makes conjured iron blocks more valuable than iron ore but less valuable than the blocks of iron they emulate.
 ## Conjured Web
 Conjured Web is created by the [*Web*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#web) spell and is significantly less durable and more flammable than vanilla webs. It cannot be obtained using Silk Touch or shears, but can be affected by pistons.
+## Gears
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=0aF_Z2-87Do
+" target="_blank"><img src="http://img.youtube.com/vi/0aF_Z2-87Do/0.jpg" 
+alt="Codex - Gears" width="240" height="180" border="10" /></a>
+
+Gears are a redstone block used to transmit signals vertically. They must be placed against a solid vertical surface and will only transmit power to gears of opposite polarity (indicated by their resting state when unpowered). They do not interact with redstone dust, requiring a repeater or comparator, but will carry a signal up to 32 blocks away from its input point. To retrieve the signal, a simple comparator is needed.
 ## Immovable Rod
 The Immovable Rod is a magical block that resists movement or destruction by any means. It can be retrieved by sneaking and right-clicking, depositing itself directly into your inventory. It also serves as a ladder, allowing a pair of rods to serve as an endless staircase.
 ## Inscribing Ink
