@@ -3,6 +3,10 @@ Acid is a liquid that can be obtained in a bucket in the Creative menu or in flo
 
 Entities partially or fully immersed in acid will take acid damage, causing their held items and armour to rapidly degrade.
 ## Alchemical Centrifuge
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Q5osA_TRuyA
+" target="_blank"><img src="http://img.youtube.com/vi/Q5osA_TRuyA/0.jpg" 
+alt="Codex - Alchemical Centrifuge" width="240" height="180" border="10" /></a>
+
 The Alchemical Centrifuge is a peculiar container block used to help automate the production of alchemical vials like antitoxin, alchemist's fire, and vial of acid. When unshaken solutions are placed in it with a heated cauldron beneath, it will spin them until either the cauldron runs out of steam or it no more shaking is needed.
 
 It can be fed by hand or with a hopper and extracted from as well, though extraction requires removing the cauldron underneath, unless a non-vanilla means of interaction is used.
