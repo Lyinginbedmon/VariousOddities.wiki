@@ -18,6 +18,12 @@ alt="Codex - Big Lock" width="240" height="180" border="10" /></a>
 Big locks can be made in stone, iron, gold, or diamond forms and are significantly more durable than their base material counterparts. When placed, they can be right-clicked with any item to set it as their key. Afterwards, right-clicking with any identical item inserts it into the lock, causing it to emit a redstone signal. The lock can be right-clicked again to retrieve the key and deactivate the redstone signal.
 ## Brazier
 A brazier is a large decorative block that can be used for lighting. Right-clicking it with either flint & steel or a fire charge will ignite it, whereas doing so with a water bucket will extinguish it, emitting a block update in both cases. Additionally, braziers can self-ignite if the blocks around them are on fire and self-extinguish if water is above them.
+## Campfire
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=OJeSXveOo8w
+" target="_blank"><img src="http://img.youtube.com/vi/OJeSXveOo8w/0.jpg" 
+alt="Codex - Campfire" width="240" height="180" border="10" /></a>
+
+Campfires are a potent and cheap temporary source of lighting and food cooking, lasting for ten minutes once lit. They are made in-world using sticks and flint (or a flint & steel), and can cook up to 4 food items simultaneously. Additionally, they give off a plume of thick smoke which can be coloured white (default), red, green, or yellow. Once extinguished (either by burning out or by manual extinguishing with a bucket of water), they leave behind a burnt-out campfire block which cannot be reignited.
 ## Conjured Ice
 Conjured Ice is created by the [*Wall of Ice*](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#wall-of-ice) spell and is similar in durability to vanilla stone despite its translucence. Moreover, it cannot be obtained using Silk Touch, is unaffected by pistons, and if broken leaves behind a temporary cloud of freezing cold air. It can also be melted using sufficient volumes of light, but does not create water when melted.
 ## Conjured Iron
