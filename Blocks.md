@@ -69,4 +69,8 @@ alt="Codex - Pots" width="240" height="180" border="10" /></a>
 
 Pots are a low-grade storage solution consisting of an 18 slot inventory which can be fed via hoppers or by tossing items on to the block. However, they cannot be extracted from using hoppers and clay pots will break entirely when broken unless the Silk Touch enchantment is applied. Conversely, a steel pot will retain its contents when broken, similar to a shulker box.
 ## Sconce
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=UdY5sBHKIu4
+" target="_blank"><img src="http://img.youtube.com/vi/UdY5sBHKIu4/0.jpg" 
+alt="Codex - Sconce" width="240" height="180" border="10" /></a>
+
 A sconce is a decorative block that can be used for lighting. When right-clicked with a torch, it emits light as well as a comparator signal of 1. The torch can be retrieved from the sconce by right-clicking, extinguishing the light.
