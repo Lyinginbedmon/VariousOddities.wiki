@@ -10,6 +10,12 @@ alt="Codex - Alchemical Centrifuge" width="240" height="180" border="10" /></a>
 The Alchemical Centrifuge is a peculiar container block used to help automate the production of alchemical vials like antitoxin, alchemist's fire, and vial of acid. When unshaken solutions are placed in it with a heated cauldron beneath, it will spin them until either the cauldron runs out of steam or it no more shaking is needed.
 
 It can be fed by hand or with a hopper and extracted from as well, though extraction requires removing the cauldron underneath, unless a non-vanilla means of interaction is used.
+## Alchemical Alembic
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=jkZRZaE4rCU
+" target="_blank"><img src="http://img.youtube.com/vi/jkZRZaE4rCU/0.jpg" 
+alt="Codex - Alchemical Alembic" width="240" height="180" border="10" /></a>
+
+The Alchemic Alembic is similar in many respects to the vanilla brewing stand, except that it must be fed ingredients by hand, cannot brew multi-stage potions such as Healing II, and can only brew one potion at a time. However, in exchange for these drawbacks, it accepts any fuel item, can be crafted and used before reaching the Nether, and can bypass the awkward potion stage of brewing entirely.
 ## Big Locks
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=yp3jbhhvGFU
 " target="_blank"><img src="http://img.youtube.com/vi/yp3jbhhvGFU/0.jpg" 
