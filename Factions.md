@@ -14,7 +14,7 @@ Reputation is an integer value ranging from 100 to -100, specific to a given fac
 Reputation values are player-specific and usually begin at 0, but specific initial reputation values can be set in the Mobs config.
 
 ### Attitudes
-There are 5 different attitudes that a given faction can have towards a specific player, based on their reputation value. From highest reputation to lowest, these attitudes are: 
+There are 5 different attitudes that a given faction can have towards a specific player, based on their reputation value, each occupying a 40-point range. From highest reputation to lowest, these attitudes are: 
 * Helpful
 * Friendly
 * Indifferent
