@@ -1,5 +1,6 @@
 * [biomequery](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#biomequery)
 * [caster](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#caster)
+* [faction](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#faction)
 * [journal](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#journal)
 * [types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Commands#types)
 
@@ -40,6 +41,27 @@ Used to adjust the caster level of a given player. By default this level is set 
 * * Decrements the caster level of Grum by 36, to a minimum of 0.
 * /caster reset @a
 * * Resets the caster level of all players to the initialCasterLevel setting.
+
+## /faction
+* `/faction <add> [username or selector] <faction name> <value>`
+* `/faction <read> [username or selector] <faction name>`
+* `/faction <remove> [username or selector] <faction name> <value>`
+* `/faction <reset> [username or selector] <faction name>`
+* `/faction <set> [username or selector] <faction name> <value>`
+
+Used to adjust the reputation of a given player with a given faction, outside of its standard modification through gameplay and the faction config. This can be used to create custom faction-changing events, as well as for administration.
+
+**Examples:**
+* /faction read goblin
+* * Returns the reputation of the command sender with the goblin faction.
+* /faction set @a[m=0] kobold 40
+* * Sets the reputation of all Survival-mode players with the kobold faction to 40.
+* /faction add Lyinginbedmon lim 1
+* * Increments the reputation of Lyinginbedmon with the lim faction by 1, to a maximum of 100.
+* /faction remove Grum blue_mountain 36
+* * Decrements the reputation of Grum with the blue_mountain faction by 36, to a minimum of -100.
+* /faction reset @a iron_sea
+* * Resets the reputation of all players with the iron_sea faction to their initial reputation setting.
 
 ## /journal
 * `/journal <add> [username] <entry>`
