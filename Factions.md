@@ -14,7 +14,14 @@ Reputation is an integer value ranging from 100 to -100, specific to a given fac
 Reputation values are player-specific and usually begin at 0, but specific initial reputation values can be set in the Mobs config.
 
 ### Attitudes
-There are 5 different attitudes that a given faction can have towards a specific player, based on their reputation value. These are: Helpful, Friendly, Indifferent, Unfriendly, and Hostile. Specific kinds of interaction are tied to specific attitudes, so while Unfriendly or Indifferent mobs will only attack you in retaliation, Hostile mobs will attack you on sight.
+There are 5 different attitudes that a given faction can have towards a specific player, based on their reputation value. From highest reputation to lowest, these attitudes are: 
+* Helpful
+* Friendly
+* Indifferent
+* Unfriendly
+* Hostile
+
+Specific kinds of interaction are tied to specific attitudes, so while Unfriendly or Indifferent mobs will only attack you in retaliation, Hostile mobs will attack you on sight.
 
 When your reputation changes sufficiently to enter a new attitude with a given faction, an alert will appear on your action bar notifying you of your new standing. Your reputation will also change 5-15 points in the same direction, preventing you from shifting back soon after from a casual mishap.
 
