@@ -15,13 +15,13 @@ This effect prevents the player from receiving any sound events and, if enabled 
 # Entangled
 Entangled is a high-strength Slowness effect. At all levels it reduces targets to 0.1% of their normal movement speed. As this is not a 100% reduction, it can be defeated by the Ring of Unfettered Motion. Entangled creatures can be identified by the writhing vines encircling them.
 
-# Fall/Magic/Projectile/Wither Immunity
+# Arrow/Fall/Magic/Wither Immunity
 These effects provide complete immunity to their respective damage type, similar to the function of vanilla Fire Resistance against fire damage.
 
 # Petrified
 Petrified is a substantially more severe form of Slowness, effecting a 100% reduction to movement speed, flying speed, and attack damage as well as a 90% reduction to reach distance. Petrified creatures can be identified by their stone physical forms.
 
-# Fall/Fire/Magic/Projectile/Wither Resistance
+# Arrow/Fall/Fire/Magic/Wither Resistance
 These effects provide 20% reduction of the relevant damage type per level to the affected creature, in line with the function of vanilla Resistance against all damage types.
 
 # Revealed
