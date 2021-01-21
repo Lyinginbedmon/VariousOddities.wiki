@@ -30,5 +30,8 @@ Revealed functions like a low-grade equivalent of the vanilla Glowing effect, by
 # Silenced
 Silenced prevents the sending of messages in chat as well as the casting of spells with Verbal components.
 
+# Sleep
+Sleep causes players and mobs to become helplessly inert, but can be removed prematurely through taking damage or sufficient loud noises. Animals will naturally fall asleep each night and awaken in the morning.
+
 # Swim Boost
 Swim Boost functions identically to Speed, except it is significantly more powerful and only functions whilst the user is in water.
