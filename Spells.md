@@ -24,6 +24,18 @@ Spells are distinguished by a variety of properties besides their actual effect.
 
 Most details of a given spell are displayed in their description as well as their item tooltip.
 
+## Caster Level
+Caster level affects many variables of different spells, ranging from their range, number of targets, to the severity of their effect. A player's caster level is typically between 0 and 20, with a caster level of 1 being require to cast any spell at all (spells require a caster level of at least twice their spell level minus 1 to be cast). A caster level of -1 is also treated as 20.
+
+### Progression
+By default, caster level does not change, however config options exist to enable it to increase over time. It will never exceed the caster level required to cast the highest level of spell enabled.
+
+As the player casts spells, their caster XP increases by an amount equal to the level of spell cast divided by their highest possible spell level. If the spell cast is more than 3 levels lower than their highest possible spell, it doesn't give any caster XP at all. Caster level increases by 1 whenever the player's caster XP reaches their current highest possible spell level times 10, then resets to 0.
+
+When this increase occurs is dependent upon config settings. It can occur shortly after a period without combat, when the player next sleeps, or instantly.
+
+Lastly, players can increase their caster level by 1 instantly by consuming a Mote of Magic (this item does not drop naturally and is intended for adventure settings).
+
 # Spells by Level
 ## Level 0
 ### Cure Minor Wounds
