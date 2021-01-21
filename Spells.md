@@ -25,7 +25,9 @@ Spells are distinguished by a variety of properties besides their actual effect.
 Most details of a given spell are displayed in their description as well as their item tooltip.
 
 ## Caster Level
-Caster level affects many variables of different spells, ranging from their range, number of targets, to the severity of their effect. A player's caster level is typically between 0 and 20, with a caster level of 1 being require to cast any spell at all (spells require a caster level of at least twice their spell level minus 1 to be cast). A caster level of -1 is also treated as 20.
+Caster level affects many variables of different spells, ranging from their range, number of targets, to the severity of their effect. A player's caster level is typically between 0 and 20, with a caster level of 1 being require to cast any spell at all (spells require a caster level of at least twice their spell level minus 1 to be castable).
+
+The initialCasterLevel gamerule can be changed to alter the starting caster level of all players (-1 by default). A caster level of -1 is treated as 20.
 
 ### Progression
 By default, caster level does not change, however config options exist to enable it to increase over time. It will never exceed the caster level required to cast the highest level of spell enabled.
