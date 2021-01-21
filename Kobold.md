@@ -21,7 +21,7 @@ In addition to standard loot for their challenge rating, kobolds will drop betwe
 # **Behaviour**
 Upon reaching adulthood, some kobolds will take on a defensive role guarding their nests. These kobolds have greater health than others and are typically armed with a stone sword at minimum. They will also regularly place torches whilst patrolling near eggs. Suitable nests are any roofed location, typically caves in the wild, and eggs will be placed in clusters.
 
-Adult kobolds will occasionally shed loose scales, roughly once every 10 minutes.
+Adult kobolds will occasionally shed loose scales, roughly once every 10 minutes. These scales can be used to brew Arrow Resistance potions.
 
 All kobolds in a group will attempt to swarm an individual target whenever possible, similar to zombie pigmen.
 
