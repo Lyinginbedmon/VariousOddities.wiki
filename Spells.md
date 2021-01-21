@@ -1,6 +1,6 @@
 # Index
 * [Anatomy of a Spell](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#anatomy-of-a-spell)
-* [Caster Level](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#anatomy-of-a-spell)
+* [Caster Level](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#caster-level)
 * [Spells by Level](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#spells-by-level)
 * * [Level 0 (aka cantrips)](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-0)
 * * [Level 1](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells#level-1)
