@@ -7,6 +7,8 @@ Additionally, some spells require additional reagents (which are displayed in th
 
 A distinguishing feature between inscribing by hand and using an Inscribing Table is that the table possesses a reference slot. This slot can contain any spell-containing item and will automatically display the combination of the currently-selected spell.
 
+Spells up to level 2 (configurable) can be inscribed without any further hassle, but higher level spells require a source of "mystic" energy in the vicinity. Some ravens and marimo provide mystic energy, as do mystic aggregators, however all sources have a specific capacity and rate of accumulation. This means that higher level spells can only be inscribed every so often.
+
 ## Inscribing Ink
 Inscribing Ink is crafted from Bottles o' Experience, a Gold Nugget, and a corresponding dye. It comes in four (4) colours: red, green, blue, and white. In addition to its use in inscribing, it can be placed on the ground similar to redstone.
 
