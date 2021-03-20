@@ -4,46 +4,94 @@ The mob types system allows different mobs and players to be given specific crea
 Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled in the config).
 ## Supertypes
 Supertypes describe the greatest properties of a creature and are frequently the most powerful among types. A mob can have more than one supertype, but this is relatively unusual.
-### ABERRATION
+### Aberration
 Abberrations are strange and otherworldly, often seeming nonsensical under our current understanding of biology, anatomy, and even physics.
-### ARTHROPOD
-Arthropods are typically insect-like and often have rigid segmented exoskeletons. They are affected by enchantments that strike against Spiders, Silverfish, and the like.
-### BEAST
-Beasts are animals of the wild and obey the standard model we recognise as "this probably just wandered out of the woods to eat your trash dude".
-### DRAGON
-Dragons are ancient and powerful reptilian creatures and are immune to paralysis status effects, including Slowness.
-### FEY
-Fey are whimsical and unnerving spirits of the world and take 20% more damage from silver and iron weaponry.
-### GIANT
+### Animal
+Animals are commonplace pets and livestock, usually with very limited intelligence.
+### Construct
+Construct are inert matter that has been shaped, assembled, and given life through magical or technological means.
++ Immune to critical hits, drowning, falling, poison, and paralysis
++ Do not need to eat, sleep, or breathe
+- Cannot regain health naturally
+### Dragon
+Dragons are ancient and powerful reptilian creatures, often with strong magical abilities.
++ Immune to paralysis
+### Elemental
+Elementals are creatures composed in part or in all of the primordial elements.
++ Immune to critical hits, poison, and paralysis
++ Do not need to eat, sleep, or breathe
+### Fey
+Fey are whimsical and unnerving spirits of the world.
+- Vulnerable to damage from silver and iron weaponry
+### Giant
 Giants are typically humanoid in shape but of drastically greater scale.
-### GOLEM
-Golems are inert matter that has been shaped, assembled, and given life through magical or technological means. They are immune to critical hits, cannot drown, suffer no damage from falling, and cannot be poisoned or paralysed (including Slowness). However, they cannot regain health naturally.
-### HUMANOID
+### Humanoid
 Humanoids are our baseline, a rectangular torso with a pair of legs, a pair of arms, and a head that does most of the work on top.
-### OUTSIDER
+### Magical Beast
+Magical beasts are similar in many respects to animals, but are often more intelligent and may have one or more magical abilities.
+### Monstrous Humanoid
+Monstrous humanoids largely resemble humanoids, but are larger or possessing of special abilities.
+### Ooze
+Oozes are gelatinous and slimy, often seeming to be a primordial form of life that has, nonetheless, persisted to the present day. They tend to lack most recognisable forms of anatomy.
++ Immune to critical hits, poison, and paralysis
++ Do not need to sleep
+### Outsider
 Outsiders are a rare breed, following most of our normal expectations for a living creature but with the slight adjustments expected of something from another dimension, such as the Nether or the End.
-### PLANT
-Plants are nature run amok, often some form of mundane flower that has been exposed to strange alchemy or magic. They are immune to critical hits, paralysis of all kinds, and poison, but take 20% more damage from fire.
-### SLIME
-Slimes are gelatinous and oozing, often seeming to be a primordial form of life that has, nonetheless, persisted to the present day. Lacking most recognisable anatomy, they are immune to critical hits and cannot be poisoned or paralysed by any means.
-### UNDEAD
++ Do not need to eat or sleep
+### Plant
+Plants are nature run amok, often some form of mundane flower that has been exposed to strange alchemy or magic.
++ Immune to critical hits, poison, and paralysis
++ Do not need to sleep
+- Vulnerable to fire damage
+### Undead
 Undead are what once was alive and now is forced to be again by supernatural means. They cannot be struck with critical hits, cannot drown, and cannot be paralysed or poisoned. However, they cannot regain health naturally, are vulnerable to Smite enchantments, and take 20% more damage from holy sources.
-### VERMIN
-Vermin are often much like beasts and animals but are frequently smaller and more hostile.
++ Immune to critical hits, poison, and paralysis
++ Do not need to eat, sleep or breathe
+- Cannot regain health naturally
+### Vermin
+Vermin are often much like beasts and animals but are frequently smaller and more hostile, including most insects and rodents.
 ## Subtypes
 Subtypes represent smaller properties and details about creatures, usually offering one or more small changes.
-### AQUATIC
-Aquatic creatures are usually encountered in water and cannot drown.
-### COLD
-Cold creatures are usually found in icy regions and may even be partially composed of ice. They take no damage from cold and 20% more damage from fire.
-### EVIL
-Evil creatures often spring from the Nether or some form of demonic influence. They are immune to evil damage and take 20% more damage from holy sources.
-### FIRE
-Fire creatures frequently originate in volcanic areas or the flames of the Nether. They take no damage from fire and 20% more damage from cold attacks.
-### HOLY
-Holy creatures are divine and splendid, rarely gracing the mortal world except to battle with their evil counterparts. They take no damage from holy sources and 20% more damage from evil.
-### ILLAGER
-Illagers are often humanoid creatures with personalities so foul they are driven from popular society. They are affected by enchantments that strike bane to Vindicators and the like.
+### Air
+Air creatures have a deep association with the atmosphere around them, often to a physical degree.
+### Aquatic
+Aquatic creatures are usually encountered in water.
++ Immune to drowning
++ Conduit Power status effect whilst in water
+### Augmented
+Augmented creatures have been altered from their original state, typically by magical effects.
+### Cold
+Cold creatures are usually found in icy regions and may even be partially composed of ice.
++ Immune to cold damage
+- Vulnerable to fire damage
+### Earth
+Earth creatures are attuned to the landscape and may be partially made of rock.
+### Extraplanar
+Creatures are considered to be extraplanar when not encountered on their home plane of existence.
+### Evil
+Evil creatures often spring from the Nether or some form of demonic influence.
++ Immune to evil damage
+- Vulnerable to holy damage
+### Fire
+Fire creatures frequently originate in volcanic areas or the flames of the Nether.
++ Immune to fire damage
+- Vulnerable to cold damage
+### Goblin
+Goblinoids are humanoid creatures notorious for being mischievous or cruel, whether this is deserved or not.
+### Holy
+Holy creatures are divine and splendid, rarely gracing the mortal world except to battle with their evil counterparts.
++ Immune to holy damage
+- Vulnerable to evil damage
+### Native
+Creatures are considered to be native if encountered in their home plane of existence.
+### Reptile
+Reptiles are often scaled, usually cold-blooded, and frequently carnivorous.
+### Shapechanger
+Shapechangers are able to alter their appearance to some degree, sometimes appearing as someone else or as an entirely different species. This gives them a reputation for trickery and deception that is sometimes as accurate as their own self portraits.
+### Water
+Water creatures are at home in large bodies of water, often never setting foot on dry land.
++ Immune to drowning
++ Conduit Power status effect when in water
 
 # Customising
 Mob types are enabled by default but can be rendered purely cosmetic by disabling their benefits and drawbacks in the varodd_groups config, under "Type Effects".
@@ -63,35 +111,66 @@ Unless specific types are assigned to them, players are considered to be the typ
 Specific players can be manipulated according to gameplay and roleplay preferences in the same way by adding their case-sensitive username to the appropriate type entries in varodd_groups, under "player groups". As an example, here "Lyinginbedmon" is classed as HOLY FEY by default.
 
 # Default types of vanilla mobs
-* **Blaze** - FIRE GOLEM
-* **Cave Spider** - ARTHROPOD
-* **Creeper** - EVIL PLANT
-* **Elder Guardian** - AQUATIC BEAST
-* **Enderdragon** - OUTSIDER DRAGON
-* **Enderman** - OUTSIDER
-* **Evoker** - ILLAGER HUMANOID
-* **Ghast** - EVIL
-* **Guardian** - AQUATIC BEAST
-* **Husk** - FIRE UNDEAD HUMANOID
-* **Illusionist** - ILLAGER HUMANOID
-* **Iron Golem** - GOLEM
-* **Magma Cube** - EVIL SLIME
-* **Shulker** - GOLEM
-* **Silverfish** - ARTHROPOD VERMIN
-* **Skeleton** - UNDEAD
-* **Skeleton Horse** - UNDEAD
-* **Slime** - SLIME
-* **Snow Golem** - COLD GOLEM
-* **Spider** - ARTHROPOD
-* **Squid** - AQUATIC
-* **Stray** - COLD UNDEAD
-* **Vex** - FEY
-* **Villager** - HUMANOID
-* **Vindicator** - ILLAGER HUMANOID
-* **Witch** - HUMANOID
-* **Wither** - EVIL UNDEAD
-* **Wither Skeleton** - UNDEAD
-* **Zombie** - UNDEAD HUMANOID
-* **Zombie Horse** - UNDEAD
-* **Zombie Pigman** - UNDEAD HUMANOID
-* **Zombie Villager** - UNDEAD HUMANOID
+* **Bat** - Animal
+* **Bee** - Vermin
+* **Blaze** - Elemental (Fire)
+* **Cat** - Animal
+* **Cave Spider** - Vermin
+* **Chicken** - Animal
+* **Cow** - Animal
+* **Creeper** - Plant (Evil)
+* **Dolphin** - Animal (Aquatic)
+* **Donkey** - Animal
+* **Drowned** - Undead
+* **Elder Guardian** - Aberration (Aquatic)
+* **Enderdragon** - Dragon (Extraplanar)
+* **Enderman** - Outsider (Extraplanar)
+* **Endermite** - Vermin (Extraplanar)
+* **Evoker** - Humanoid
+* **Fox** - Animal
+* **Ghast** - Outsider (Extraplanar)
+* **Guardian** - Aberration (Aquatic)
+* **Hoglin** - Animal (Extraplanar)
+* **Horse** - Animal
+* **Husk** - Undead
+* **Illusionist** - Humanoid
+* **Iron Golem** - Construct
+* **Llama** - Animal
+* **Magma Cube** - Ooze (Extraplanar, Fire)
+* **Ocelot** - Animal
+* **Panda** - Animal
+* **Parrot** - Animal
+* **Phantom** - Undead (Evil)
+* **Pig** - Animal
+* **Piglin** - Humanoid (Extraplanar)
+* **Piglin Brute** - Humanoid (Extraplanar)
+* **Pillager** - Humanoid
+* **Player** - Humanoid
+* **Polar Bear** - Animal
+* **Rabbit** - Animal
+* **Ravager** - Magical Beast
+* **Sheep** - Animal
+* **Shulker** - Construct (Extraplanar)
+* **Silverfish** - Vermin
+* **Skeleton** - Undead
+* **Skeleton Horse** - Undead
+* **Slime** - Ooze
+* **Snow Golem** - Construct (Cold)
+* **Spider** - Vermin
+* **Squid** - Animal (Aquatic)
+* **Stray** - Undead
+* **Strider** - Magical Beast (Extraplanar, Fire)
+* **Turtle** - Animal
+* **Vex** - Fey
+* **Villager** - Humanoid
+* **Vindicator** - Humanoid
+* **Wandering Trader** - Humanoid
+* **Witch** - Humanoid
+* **Wither** - Undead
+* **Wither Skeleton** - Undead
+* **Wolf** - Animal
+* **Zoglin** - Undead
+* **Zombie** - Undead
+* **Zombie Horse** - Undead
+* **Zombified Piglin** - Undead
+* **Zombie Villager** - Undead
