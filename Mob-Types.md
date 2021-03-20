@@ -44,10 +44,11 @@ Plants are nature run amok, often some form of mundane flower that has been expo
 + Do not need to sleep
 - Vulnerable to fire damage
 ### Undead
-Undead are what once was alive and now is forced to be again by supernatural means. They cannot be struck with critical hits, cannot drown, and cannot be paralysed or poisoned. However, they cannot regain health naturally, are vulnerable to Smite enchantments, and take 20% more damage from holy sources.
+Undead are what once was alive and now is forced to be again by supernatural means.
 + Immune to critical hits, poison, and paralysis
 + Do not need to eat, sleep or breathe
 - Cannot regain health naturally
+- Vulnerable to holy damage
 ### Vermin
 Vermin are often much like beasts and animals but are frequently smaller and more hostile, including most insects and rodents.
 ## Subtypes
