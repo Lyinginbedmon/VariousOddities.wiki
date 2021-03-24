@@ -67,6 +67,7 @@ Cold creatures are usually found in icy regions and may even be partially compos
 - Vulnerable to fire damage
 ### Earth
 Earth creatures are attuned to the landscape and may be partially made of rock.
++ Mine stone and dirt blocks 30% faster
 ### Extraplanar
 Creatures are considered to be extraplanar when not encountered on their home plane of existence.
 ### Evil
