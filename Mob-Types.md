@@ -105,7 +105,9 @@ If a creature type conveys immunity to a given form of damage, they will never t
 Some specific effects, such as paralysis and poison, are ineffectual against unusual or especially-powerful anatomies. "Paralysis" is here defined as any status effect that would reduce the victim's speed attribute to 0, such as especially strong Slowness effects.
 
 ## Eating/Sleeping/Breathing
-Different creatures need to perform different basic common actions. A creature that does not need to breathe cannot be suffocated or drowned, a creature that does not need to eat cannot starve, and a creature that does not need to sleep cannot use a bed and does not create phantoms as a result. What actions a creature can perform is drawn from the aggregate of their supertypes (actions that all their supertypes possess) and modified by their subtypes (such as an Outsider being unable to sleep, but an Outsider (Native) being able to).
+Different creatures need to perform different basic common actions. A creature that does not need to breathe cannot be suffocated or drowned, a creature that does not need to eat cannot starve, and a creature that does not need to sleep cannot use a bed and does not create phantoms as a result.
+
+What actions a creature can perform is drawn from the aggregate of their supertypes (actions that all their supertypes possess) and modified by their subtypes (such as an Outsider being unable to sleep, but an Outsider (Native) being able to).
 
 ## Natural health regeneration
 Most artificial creatures (ie. constructs and undead) do not possess the capacity to regenerate health naturally. This is represented by an inability to restore their hunger bar beyond 17 (8.5 drumsticks), severely limiting their ability to regain health.
