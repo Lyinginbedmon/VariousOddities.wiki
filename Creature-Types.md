@@ -93,7 +93,8 @@ Holy creatures are divine and splendid, rarely gracing the mortal world except t
 + Immune to holy damage
 - Vulnerable to evil damage
 ### Native
-Creatures are considered to be native if encountered in their home plane of existence.
+Creatures are considered to be native if encountered in their home plane of existence. Typically this subtype is only present on some Outsiders.
++ Need to sleep and eat
 ### Reptile
 Reptiles are often scaled, usually cold-blooded, and frequently carnivorous.
 ### Shapechanger
