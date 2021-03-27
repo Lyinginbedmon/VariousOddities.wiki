@@ -13,9 +13,9 @@
 * * [Spells](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells)
 * [Factions](https://github.com/Lyinginbedmon/VariousOddities/wiki/Factions)
 * [Creature types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types)
-* * [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#supertypes)
-* * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#subtypes)
-* * [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#customising)
+* * [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#supertypes)
+* * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#subtypes)
+* * [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#customising)
 * [Phylacteries](https://github.com/Lyinginbedmon/VariousOddities/wiki/Phylacteries)
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
