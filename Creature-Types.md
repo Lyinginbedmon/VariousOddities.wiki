@@ -1,5 +1,13 @@
 The creature types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed through the /types list command.
 
+# Index
+* [The Types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#the-types)
+** [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#supertypes)
+** [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#subtypes)
+* [Common properties](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#common-properties)
+* [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#customising)
+** [Default types of vanilla mobs](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#default-types-of-vanilla-mobs)
+
 # The Types
 Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled to do so in the config).
 ## Supertypes
