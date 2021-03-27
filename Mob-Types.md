@@ -101,6 +101,8 @@ Several properties recur throughout the types, here is a more elaborate explanat
 ## Vulnerability/Resistance/Immunity to damage
 If a creature type conveys immunity to a given form of damage, they will never take damage from that type. Resistance and vulnerability convey a 50% adjustment in the appropriate direction (-50% for resistance, +50% for vulnerability) against the specified damage type.
 
+A creature with multiple applicable resistances to the same damage type will apply the resistance only once, not once per instance. Hence, a creature with types granting them Resistance to Fire multiple times will only receive the standard benefit of resistance, rather than reducing the damage further or attaining wholesale Immunity to Fire. Conflicting resistances cancel out unless one side outnumbers the other, hence a creature with Resistance to Drowning and Vulnerability to Drowning will take normal damage instead, unless it had a second instance of either.
+
 ## Immunity to effects
 Some specific effects, such as paralysis and poison, are ineffectual against unusual or especially-powerful anatomies. "Paralysis" is here defined as any status effect that would reduce the victim's speed attribute to 0, such as especially strong Slowness effects.
 
