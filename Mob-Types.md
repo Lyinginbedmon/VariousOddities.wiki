@@ -95,22 +95,37 @@ Water creatures are at home in large bodies of water, often never setting foot o
 + Immune to drowning
 + Conduit Power status effect when in water
 
+# Common properties
+Several properties recur throughout the types, here is a more elaborate explanation of what they mean
+
+## Vulnerability/Resistance/Immunity to damage
+If a creature type conveys immunity to a given form of damage, they will never take damage from that type. Resistance and vulnerability convey a 50% adjustment in the appropriate direction (-50% for resistance, +50% for vulnerability) against the specified damage type.
+
+## Immunity to effects
+Some specific effects, such as paralysis and poison, are ineffectual against unusual or especially-powerful anatomies. "Paralysis" is here defined as any status effect that would reduce the victim's speed attribute to 0, such as especially strong Slowness effects.
+
+## Eating/Sleeping/Breathing
+Different creatures need to perform different basic common actions. A creature that does not need to breathe cannot be suffocated or drowned, a creature that does not need to eat cannot starve, and a creature that does not need to sleep cannot use a bed and does not create phantoms as a result. What actions a creature can perform is drawn from the aggregate of their supertypes (actions that all their supertypes possess) and modified by their subtypes (such as an Outsider being unable to sleep, but an Outsider (Native) being able to).
+
+## Natural health regeneration
+Most artificial creatures (ie. constructs and undead) do not possess the capacity to regenerate health naturally. This is represented by an inability to restore their hunger bar beyond 17 (8.5 drumsticks), severely limiting their ability to regain health.
+
 # Customising
 Mob types are enabled by default but can be rendered purely cosmetic by disabling their benefits and drawbacks in the varodd_groups config, under "Type Effects".
 
-Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once.
+Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once, though this is not recommended and it is typically advised to have 1 supertype and 3 or fewer subtypes.
 
 In addition to altering the config file, types can also be viewed and altered using the /types command ingame.
 
 ## Mobs
-The types of different mobs can be manipulated by adding/removing their namespace ID from the different entries in varodd_groups, under "mob groups". For instance, rabbits could be classed as ILLAGER ABERRATION by adding "minecraft:rabbit" under the ILLAGER and ABERRATION entries. It is not currently possible to assign specific types to specific mobs, only to all mobs of the same type.
+The types of different mobs can be manipulated by adding/removing their namespace ID from the different entries in varodd_groups, under "mob groups". For instance, rabbits could be classed as Aberration (Evil) by adding "minecraft:rabbit" under the Evil and Aberration entries. It is not currently possible to assign specific types to specific mobs, only to all mobs of the same type.
 
 If type effects are enabled, removing types from creatures can affect vanilla behaviours. For instance, removing UNDEAD from vanilla zombies will prevent them from being affected by the Smite enchantment.
 
 ## Players
-Unless specific types are assigned to them, players are considered to be the types for which "minecraft:player" has been assigned in the mob groups. By default, this is set to HUMANOID.
+Unless specific types are assigned to them, players are considered to be the types for which "minecraft:player" has been assigned in the mob groups. By default, this is set to Humanoid.
 
-Specific players can be manipulated according to gameplay and roleplay preferences in the same way by adding their case-sensitive username to the appropriate type entries in varodd_groups, under "player groups". As an example, here "Lyinginbedmon" is classed as HOLY FEY by default.
+Specific players can be manipulated according to gameplay and roleplay preferences in the same way by adding types to them using the /types command or appropriately modifying the config. As an example, "_Lying" is classed as Fey (Holy) by default in the config file.
 
 # Default types of vanilla mobs
 * **Bat** - Animal
