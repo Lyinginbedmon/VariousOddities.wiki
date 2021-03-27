@@ -12,7 +12,7 @@
 * * [Schools of Magic](https://github.com/Lyinginbedmon/VariousOddities/wiki/Magic#schools-of-magic)
 * * [Spells](https://github.com/Lyinginbedmon/VariousOddities/wiki/Spells)
 * [Factions](https://github.com/Lyinginbedmon/VariousOddities/wiki/Factions)
-* [Mob types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types)
+* [Creature types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types)
 * * [Supertypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#supertypes)
 * * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#subtypes)
 * * [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Mob-Types#customising)
