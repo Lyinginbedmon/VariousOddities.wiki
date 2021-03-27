@@ -1,11 +1,11 @@
-The mob types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed in the Adventurer's Journal after gleaning them either through inspection with a Magnifying Glass or through combat, or through the /types command.
+The creature types system allows different mobs and players to be given specific creature types either simply for flavour in roleplaying or for actual gameplay benefit. The current server-side types of a given mob or player can be viewed through the /types list command.
 
 # The Types
-Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled in the config).
+Types are broken down into supertypes and subtypes and many provide gameplay benefits (if enabled to do so in the config).
 ## Supertypes
-Supertypes describe the greatest properties of a creature and are frequently the most powerful among types. A mob can have more than one supertype, but this is relatively unusual. Certain properties, such as eating, sleeping, or breathing, are additive between supertypes. Hence, if a creature possesses any one supertype that needs to breathe, no amount of types that don't will allow them to avoid suffocation.
+Supertypes describe the greatest properties of a creature and are frequently the most powerful among types. Typically creatures have only one supertype.
 ### Aberration
-Abberrations are strange and otherworldly, often seeming nonsensical under our current understanding of biology, anatomy, and even physics.
+Aberrations are strange and otherworldly, often seeming nonsensical under our current understanding of biology, anatomy, and even physics.
 ### Animal
 Animals are commonplace pets and livestock, usually with very limited intelligence.
 ### Construct
@@ -52,7 +52,7 @@ Undead are what once was alive and now is forced to be again by supernatural mea
 ### Vermin
 Vermin are often much like beasts and animals but are frequently smaller and more hostile, including most insects and rodents.
 ## Subtypes
-Subtypes represent smaller properties and details about creatures, usually offering one or more small changes.
+Subtypes represent smaller properties and details about creatures, usually offering one or more small changes. Creatures can have any number of subtypes, though it is unusual to have more than 3 at most.
 ### Air
 Air creatures have a deep association with the atmosphere around them, often to a physical degree.
 ### Aquatic
