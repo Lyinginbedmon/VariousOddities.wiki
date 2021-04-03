@@ -18,11 +18,13 @@ Aberrations are strange and otherworldly, often seeming nonsensical under our cu
 Animals are commonplace pets and livestock, usually with very limited intelligence.
 ### Construct
 Construct are inert matter that has been shaped, assembled, and given life through magical or technological means.
++ +5 player health
 + Immune to critical hits, drowning, falling, poison, and paralysis
 + Do not need to eat, sleep, or breathe
 - Cannot regain health naturally
 ### Dragon
 Dragons are ancient and powerful reptilian creatures, often with strong magical abilities.
++ +10 player health
 + Immune to paralysis
 ### Elemental
 Elementals are creatures composed in part or in all of the primordial elements.
@@ -30,6 +32,7 @@ Elementals are creatures composed in part or in all of the primordial elements.
 + Do not need to eat, sleep, or breathe
 ### Fey
 Fey are whimsical and unnerving spirits of the world.
+- -5 player health
 - Vulnerable to damage from silver and iron weaponry
 ### Giant
 Giants are typically humanoid in shape but of drastically greater scale.
@@ -37,10 +40,12 @@ Giants are typically humanoid in shape but of drastically greater scale.
 Humanoids are our baseline, a rectangular torso with a pair of legs, a pair of arms, and a head that does most of the work on top.
 ### Magical Beast
 Magical beasts are similar in many respects to animals, but are often more intelligent and may have one or more magical abilities.
++ +5 player heath
 ### Monstrous Humanoid
 Monstrous humanoids largely resemble humanoids, but are larger or possessing of special abilities.
 ### Ooze
 Oozes are gelatinous and slimy, often seeming to be a primordial form of life that has, nonetheless, persisted to the present day. They tend to lack most recognisable forms of anatomy.
++ +5 player health
 + Immune to critical hits, poison, and paralysis
 + Do not need to sleep
 ### Outsider
@@ -53,6 +58,7 @@ Plants are nature run amok, often some form of mundane flower that has been expo
 - Vulnerable to fire damage
 ### Undead
 Undead are what once was alive and now is forced to be again by supernatural means.
++ +10 player health
 + Immune to critical hits, poison, and paralysis
 + Do not need to eat, sleep or breathe
 - Cannot regain health naturally
