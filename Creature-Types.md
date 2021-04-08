@@ -73,7 +73,7 @@ Air creatures have a deep association with the atmosphere around them, often to 
 Amphibious creatures are a subset of Aquatic creatures able to breathe normally on dry land.
 + Can breathe air
 ### Aquatic
-Aquatic creatures are usually encountered in water.
+Aquatic creatures are usually encountered in water, rarely venturing outside of it for long.
 + Can breathe underwater
 + Conduit Power status effect whilst in water
 - Cannot breathe air
@@ -110,7 +110,7 @@ Reptiles are often scaled, usually cold-blooded, and frequently carnivorous.
 ### Shapechanger
 Shapechangers are able to alter their appearance to some degree, sometimes appearing as someone else or as an entirely different species. This gives them a reputation for trickery and deception that is sometimes as accurate as their own self portraits.
 ### Water
-Water creatures are at home in large bodies of water, often never setting foot on dry land.
+Water creatures are at home in large bodies of water, but are not restricted to like most Aquatic creatures.
 + Can breathe underwater
 + Conduit Power status effect when in water
 
