@@ -69,10 +69,14 @@ Vermin are often much like beasts and animals but are frequently smaller and mor
 Subtypes represent smaller properties and details about creatures, usually offering one or more small changes. Creatures can have any number of subtypes, though it is unusual to have more than 3 at most.
 ### Air
 Air creatures have a deep association with the atmosphere around them, often to a physical degree.
+### Amphibious
+Amphibious creatures are a subset of Aquatic creatures able to breathe normally on dry land.
++ Can breathe air
 ### Aquatic
 Aquatic creatures are usually encountered in water.
-+ Immune to drowning
++ Can breathe underwater
 + Conduit Power status effect whilst in water
+- Cannot breathe air
 ### Augmented
 Augmented creatures have been altered from their original state, typically by magical effects.
 ### Cold
@@ -107,7 +111,7 @@ Reptiles are often scaled, usually cold-blooded, and frequently carnivorous.
 Shapechangers are able to alter their appearance to some degree, sometimes appearing as someone else or as an entirely different species. This gives them a reputation for trickery and deception that is sometimes as accurate as their own self portraits.
 ### Water
 Water creatures are at home in large bodies of water, often never setting foot on dry land.
-+ Immune to drowning
++ Can breathe underwater
 + Conduit Power status effect when in water
 
 # Common properties
@@ -124,22 +128,19 @@ Some specific effects, such as paralysis and poison, are ineffectual against unu
 ## Eating/Sleeping/Breathing
 Different creatures need to perform different basic common actions. A creature that does not need to breathe cannot be suffocated or drowned, a creature that does not need to eat cannot starve, and a creature that does not need to sleep cannot use a bed and does not create phantoms as a result.
 
+Some creatures can breathe underwater but not in open air, and will begin to suffer drowning damage after a short time. This can be mitigated through the use of Water Breathing potions and the Respiration enchantment, which extends their breathing time on land just as it extends the water breathing time for other creatures.
+
 What actions a creature can perform is drawn from the aggregate of their supertypes (actions that all their supertypes possess) and modified by their subtypes (such as an Outsider being unable to sleep, but an Outsider (Native) being able to).
 
 ## Natural health regeneration
-Most artificial creatures (ie. constructs and undead) do not possess the capacity to regenerate health naturally. This is represented by an inability to restore their hunger bar beyond 17 (8.5 drumsticks), severely limiting their ability to regain health.
+Most artificial creatures (ie. constructs and undead) do not possess the capacity to regenerate health naturally. They are still able to consume food, but will not regain health from a full hunger bar. This is not true of food that provides status effects, such as golden apples.
 
 # Customising
-Mob types are enabled by default but can be rendered purely cosmetic by disabling their benefits and drawbacks in the varodd_groups config, under "Type Effects".
+Mob types are enabled by default but can be rendered purely cosmetic by disabling their benefits and drawbacks in the varodd config.
 
 Both for mobs and players, there is no limitation on which types can be held simultaneously and how many a mob or player can have. Should it be desired, a player can have every single type at once, though this is not recommended and it is typically advised to have 1 supertype and 3 or fewer subtypes.
 
-In addition to altering the config file, types can also be viewed and altered using the /types command ingame.
-
-## Mobs
-The types of different mobs can be manipulated by adding/removing their namespace ID from the different entries in varodd_groups, under "mob groups". For instance, rabbits could be classed as Aberration (Evil) by adding "minecraft:rabbit" under the Evil and Aberration entries. It is not currently possible to assign specific types to specific mobs, only to all mobs of the same type.
-
-If type effects are enabled, removing types from creatures can affect vanilla behaviours. For instance, removing UNDEAD from vanilla zombies will prevent them from being affected by the Smite enchantment.
+Types listed in the config are true of all worlds immediately after generation. The /types command can modify the types of all creatures ingame without affecting the config or other world saves.
 
 ## Players
 Unless specific types are assigned to them, players are considered to be the types for which "minecraft:player" has been assigned in the mob groups. By default, this is set to Humanoid.
