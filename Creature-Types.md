@@ -102,6 +102,11 @@ Goblinoids are humanoid creatures notorious for being mischievous or cruel, whet
 Holy creatures are divine and splendid, rarely gracing the mortal world except to battle with their evil counterparts.
 + Immune to holy damage
 - Vulnerable to evil damage
+### Incorporeal
+Incorporeal creatures are spectral and insubstantive, often seeming to be ghosts, apparitions, or clouds of vapour.
++ Immune to fall damage
++ Able to pass through any block open to the air on at least one side, as well as through other entities
+- Cannot affect blocks by landing or walking on them, such as pressure plates or crops
 ### Native
 Creatures are considered to be native if encountered in their home plane of existence. Typically this subtype is only present on some Outsiders.
 + Need to sleep and eat
