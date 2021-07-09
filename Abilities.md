@@ -1,0 +1,1 @@
+*Various Oddities* includes a wide range of special abilities which can be used to modify gameplay in numerous ways, ranging from the discrete addition of attribute modifiers to special attacks. Creatures can obtain abilities from their creature types, their species, or their entity using the /abilities command, as well as from special equipment.
