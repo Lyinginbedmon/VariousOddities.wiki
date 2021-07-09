@@ -46,8 +46,10 @@ Monstrous humanoids largely resemble humanoids, but are larger or possessing of 
 ### Ooze
 Oozes are gelatinous and slimy, often seeming to be a primordial form of life that has, nonetheless, persisted to the present day. They tend to lack most recognisable forms of anatomy.
 + +5 player health
++ Blindsight
 + Immune to critical hits, poison, and paralysis
 + Do not need to sleep
+- Blind
 ### Outsider
 Outsiders are a rare breed, following most of our normal expectations for a living creature but with the slight adjustments expected of something from another dimension, such as the Nether or the End.
 + Do not need to eat or sleep
