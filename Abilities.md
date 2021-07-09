@@ -8,8 +8,6 @@ Most abilities are constantly active without being engaged. These abilities are 
 Creatures with this ability cannot see almost anything normally. Other mobs do not render regardless of their normal visibility, terrain is completely transparent, and even the sky is in a perpetual noise state. However, by stepping on or running their hand over surfaces, they are able to temporarily picture the environment around them.
 ## Blindsight
 Creatures with this ability find all entities to whom they have line-of-sight to glow, allowing them to be perceived even when invisible or when the creature itself is blind. This effect does not extend through terrain.
-## Water Breathing
-Creatures with this ability do not lose air whilst underwater, allowing them to stay submerged indefinitely.
 ## Breath Weapon
 ## Burrow
 ## Climb
@@ -62,5 +60,7 @@ The swim ability allows creatures more agility whilst underwater, giving them ac
 Similar to blindsight, creatures with tremorsense can perceive nearby entities as glowing as long as the entity is in contact with the ground. If the creature has the Aquatic subtype, this ability also affects entities in bodies of water.
 ## Unnatural Resilience
 This ability is generally exclusive to creatures who cannot heal naturally, such as constructs or undead, and allows them to benefit from high hunger and thereby regenerate health normally.
+## Water Breathing
+Creatures with this ability do not lose air whilst underwater, allowing them to stay submerged indefinitely.
 ## Water Walking
 Creatures with this ability are able to treat all kinds of water block as a solid object for the purpose of walking, unless they are sneaking. If submerged, they are still able to swim normally. In some cases, they can also walk on lava.
