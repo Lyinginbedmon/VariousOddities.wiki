@@ -71,6 +71,7 @@ Vermin are often much like beasts and animals but are frequently smaller and mor
 Subtypes represent smaller properties and details about creatures, usually offering one or more small changes. Creatures can have any number of subtypes, though it is unusual to have more than 3 at most.
 ### Air
 Air creatures have a deep association with the atmosphere around them, often to a physical degree.
++ Flight (perfect)
 ### Amphibious
 Amphibious creatures are a subset of Aquatic creatures able to breathe normally on dry land.
 + Can breathe air
@@ -87,7 +88,7 @@ Cold creatures are usually found in icy regions and may even be partially compos
 - Vulnerable to fire damage
 ### Earth
 Earth creatures are attuned to the landscape and may be partially made of rock.
-+ Mine stone and dirt blocks 30% faster
++ Burrow
 ### Extraplanar
 Creatures are considered to be extraplanar when not encountered on their home plane of existence.
 ### Evil
