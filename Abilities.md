@@ -30,15 +30,17 @@ The explode ability is the hallmark of the Creeper, and behaves identically, rig
 When damaged, creatures with the fast healing ability recover health every 6 seconds according to the rate of the ability (default 2), in addition to any health recovery afforded them by other sources, such as hunger.
 ## Flight
 ## Gaseous Form
+Creatures in a gaseous form cannot collide with other creatures and do not take falling damage.
 ## Ghost Form
 Ghost Form is an activated ability that allows the creature to enter a state of incorporeality, as well as to exit it.
 ## Health
+A health modifier alters the creature's base maximum health, whether positively or negatively.
 ## Hearthstone
 ## Heat
 ## Hold Breath
-Creatures with this ability can hold their breath twice as long as others.
+Creatures with this ability can hold their breath twice as long as others, whether that be in air or underwater.
 ## Incorporeality
-Incorporeal creatures can pass through almost any block with at least one side exposed to the open air. They also do not take falling damage and cannot be harmed by non-magical sources.
+Incorporeal creatures can pass through almost any block with at least one side exposed to the open air. They also do not take falling damage, cannot collide with other creatures, and cannot be harmed by non-magical sources.
 ## Light Sensitivity
 Light-sensitive creatures are more accustomed to dark areas and suffer from the Dazzled status effect when exposed to bright light.
 ## Natural Armour
