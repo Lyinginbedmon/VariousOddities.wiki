@@ -14,11 +14,14 @@ Creatures with this ability do not lose air whilst underwater, allowing them to 
 ## Burrow
 ## Climb
 ## Damage Reduction
+Damage reduction reduces all incoming damage by a set amount, excluding damage of the indicated types. A given damage event must contain ALL of the stated damage types in order to bypass the reduction. Damage reduction with no indicated types cannot be bypassed.
 ## Damage Resistance
+Damage resistance is similar in function to resistance, but increases, decreases, or nullifies damage based on the resistance type (vulnerable, resistant, immune) rather than removing a set amount of damage.
 ## Darkvision
 Creatures with this ability have constant Night Vision, allowing them to see clearly regardless of lighting conditions.
 ## Dimension Door
 ## Epic Resilience
+This ability functions as a configurable damage cap, with a soft and hard limit. Damage up to and including the soft cap is dealt as normal, but every point of damage beyond that is reduced to 1/10. Damage over the soft cap is discarded entirely.
 ## Etherealness
 Ethereal creatures are similar to incorporeal creatures, but without the need for an exposed edge when passing through blocks.
 ## Explode
@@ -28,6 +31,7 @@ When damaged, creatures with the fast healing ability recover health every 6 sec
 ## Flight
 ## Gaseous Form
 ## Ghost Form
+Ghost Form is an activated ability that allows the creature to enter a state of incorporeality, as well as to exit it.
 ## Health
 ## Hearthstone
 ## Heat
@@ -41,7 +45,9 @@ Light-sensitive creatures are more accustomed to dark areas and suffer from the 
 Creatures with natural armour have a native bonus to their armour value, in addition to the benefits of worn armour.
 ## Poison
 ## Rend
+Melee attacks from creatures with the rend ability deal damage to armour worn by the victim proportional to its maximum durability (25% by default). Armour that cannot be damaged instead is knocked off. Only one armour slot is affected per attack, randomly selected without regard for whether an item is worn in that slot.
 ## Resistance
+Unlike damage reduction, resistance functions *exclusively* against one damage type, reducing it by a set amount.
 ## Size
 ## Spell Immunity
 ## Status Effect
