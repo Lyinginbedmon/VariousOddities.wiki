@@ -58,6 +58,8 @@ Unlike damage reduction, resistance functions *exclusively* against one damage t
 ## Size
 Size alters the visual and hitbox scaling of the entity (currently players-only), ranging from a mere 2 pixels tall and able to squeeze under a bed to towering above even the tallest of Giants. The exact scale can be controlled through NBT data, with the rough value being defined by the size class (selected from fine, diminutive, tiny, small, medium, large, huge, gargantuan, and colossal).
 ## Spell Immunity
+## Stability
+This ability grants a 20% increase in knockback resistance.
 ## Status Effect
 This ability allows a creature to have a certain status effect constantly active.
 ## Strength
