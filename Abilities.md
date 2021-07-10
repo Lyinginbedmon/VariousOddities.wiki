@@ -9,8 +9,11 @@ Creatures with this ability cannot see almost anything normally. Other mobs do n
 ## Blindsight
 Creatures with this ability find all entities to whom they have line-of-sight to glow, allowing them to be perceived even when invisible or when the creature itself is blind. This effect does not extend through terrain.
 ## Breath Weapon
+A breath weapon is a conical or line-shaped burst in the direction the creature is looking that deals damage to all living entities within its area. The exact damage amount and type can vary considerably between breath weapons, and a creature can have one breath weapon of a given damage type.
 ## Burrow
+Burrow is an activated ability that places the creature into a crawling pose and allows them to pass freely through dirt-like blocks (and also stone blocks in some cases). Most burrow abilities do not break the blocks passed through and hence do not leave a tunnel for other creatures to follow, but this is not always the case.
 ## Climb
+Climb is an activated ability that allows the creature to climb walls much like a Spider.
 ## Damage Reduction
 Damage reduction reduces all incoming damage by a set amount, excluding damage of the indicated types. A given damage event must contain ALL of the stated damage types in order to bypass the reduction. Damage reduction with no indicated types cannot be bypassed.
 ## Damage Resistance
@@ -18,6 +21,7 @@ Damage resistance is similar in function to resistance, but increases, decreases
 ## Darkvision
 Creatures with this ability have constant Night Vision, allowing them to see clearly regardless of lighting conditions.
 ## Dimension Door
+This activated ability allows the creature to teleport to a position they can see within range. In the event that such a teleport would place the creature in danger, such as by suffocation in terrain or by falling, the ability will attempt to find the closest safe position within a short distance of the target position.
 ## Epic Resilience
 This ability functions as a configurable damage cap, with a soft and hard limit. Damage up to and including the soft cap is dealt as normal, but every point of damage beyond that is reduced to 1/10. Damage over the soft cap is discarded entirely.
 ## Etherealness
@@ -27,6 +31,7 @@ The explode ability is the hallmark of the Creeper, and behaves identically, rig
 ## Fast Healing
 When damaged, creatures with the fast healing ability recover health every 6 seconds according to the rate of the ability (default 2), in addition to any health recovery afforded them by other sources, such as hunger.
 ## Flight
+Flight is an activated ability that, as might be expected, allows the creature to fly. All forms of flight share some basic properties when active: A degree of slow falling when not sneaking, a lesser degree of slow falling when in a flying pose, the ability to enter a flying pose without the need of an elytra, and access to periodic directional bursts of speed. The quality of the flight ability (ranging from poor to perfect) affects the degree of slow falling as well as the frequency that speed boosts can be used.
 ## Gaseous Form
 Creatures in a gaseous form cannot collide with other creatures and do not take falling damage.
 ## Ghost Form
@@ -34,7 +39,9 @@ Ghost Form is an activated ability that allows the creature to enter a state of 
 ## Health
 A health modifier alters the creature's base maximum health, whether positively or negatively.
 ## Hearthstone
+Hearthstone is an activated ability that teleports the creature to its home or bed position, as long as it is within the same dimension as that position.
 ## Heat
+Heat causes fire damage to creatures that attack the host creature, as well as adding fire damage to the host creature's melee attacks.
 ## Hold Breath
 Creatures with this ability can hold their breath twice as long as others, whether that be in air or underwater.
 ## Incorporeality
@@ -49,6 +56,7 @@ Melee attacks from creatures with the rend ability deal damage to armour worn by
 ## Resistance
 Unlike damage reduction, resistance functions *exclusively* against one damage type, reducing it by a set amount.
 ## Size
+Size alters the visual and hitbox scaling of the entity (currently players-only), ranging from a mere 2 pixels tall and able to squeeze under a bed to towering above even the tallest of Giants. The exact scale can be controlled through NBT data, with the rough value being defined by the size class (selected from fine, diminutive, tiny, small, medium, large, huge, gargantuan, and colossal).
 ## Spell Immunity
 ## Status Effect
 This ability allows a creature to have a certain status effect constantly active.
