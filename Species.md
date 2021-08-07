@@ -3,6 +3,8 @@ Species are clusters of [creature types](https://github.com/Lyinginbedmon/Variou
 ## Selecting a species
 Species are selected from the species selection screen, which can be brought up using the /species select command or (depending on config settings) instantly upon first entering a world. This screen displays each available species on the server, with its basic statistics such as health, damage, and armour, each of its abilities, and a star-based ranking of its power relative to other species. If this is your first time seeing the screen, feel free to take your time, as you will be given Resistance XV until you make a decision.
 
+Note that some species are marked as being too powerful for fair play in Survival mode, and can only be selected if you are in Creative mode.
+
 If you have custom creature types, these may interfere with the intended function of the species (as they will overrule the creature types of the species), and a button will be displayed to control whether your types are removed upon selecting. If you instead want to remove your species or simply don't want to select one, the button in the top right will exit the screen whilst selecting no species.
 
 ## Properties
