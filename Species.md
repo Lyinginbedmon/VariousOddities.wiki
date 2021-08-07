@@ -1,8 +1,15 @@
 Species are clusters of [creature types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types), [abilities](https://github.com/Lyinginbedmon/VariousOddities/wiki/Abilities), and other details that can be selected to alter gameplay in predefined ways. There are several species available by default, but more can be added or changed through the use of datapacks.
+
 ## Selecting a species
 Species are selected from the species selection screen, which can be brought up using the /species select command or (depending on config settings) instantly upon first entering a world. This screen displays each available species on the server, with its basic statistics such as health, damage, and armour, each of its abilities, and a star-based ranking of its power relative to other species. If this is your first time seeing the screen, feel free to take your time, as you will be given Resistance XV until you make a decision.
 
 If you have custom creature types, these may interfere with the intended function of the species (as they will overrule the creature types of the species), and a button will be displayed to control whether your types are removed upon selecting. If you instead want to remove your species or simply don't want to select one, the button in the top right will exit the screen whilst selecting no species.
+
+## Properties
+Species consist of three major properties defined in JSON data as part of a datapack:
+* Origin dimension, which affects where and when the creature is defined as Native vs Extraplanar
+* [Creature types](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types), which provide a set of initial benefits and drawbacks
+* [Abilities](https://github.com/Lyinginbedmon/VariousOddities/wiki/Abilities), which fine-tune the species as desired with additional capabilities, statistic changes, and disadvantages
 
 ## Default species
 ### Aasimar
