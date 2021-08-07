@@ -13,9 +13,9 @@ Additionally, there is the replace_supertypes operation which replaces the creat
 
 ## Default templates
 ### Celestial
-Animal or Vermin creatures being Magical Beasts, creature becomes Extraplanar, becomes hardier against magic, cold, acid, and lightning damage, and can smite Evil creatures once per day.
+Animal or Vermin creatures become Magical Beasts, creature becomes Extraplanar, becomes hardier against magic, cold, acid, and lightning damage, and can smite Evil creatures once per day.
 ### Fiendish
-Animal or Vermin creatures being Magical Beasts, creature becomes Extraplanar, becomes hardier against magic, cold, acid, and lightning damage, and can smite Holy creatures once per day.
+Animal or Vermin creatures become Magical Beasts, creature becomes Extraplanar, becomes hardier against magic, cold, acid, and lightning damage, and can smite Holy creatures once per day.
 ### Lich
 Creature becomes Undead, loses all health abilities, but gains significant natural defenses against most damage, resistance to mind-affecting spells, and their melee attacks have a chance to momentarily paralyse enemies.
 ### Zombie
