@@ -18,7 +18,7 @@
 * * * [Subtypes](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#subtypes)
 * * * [Customising](https://github.com/Lyinginbedmon/VariousOddities/wiki/Creature-Types#customising)
 * * [Abilities](https://github.com/Lyinginbedmon/VariousOddities/wiki/Abilities)
-* * Templates
+* * [Templates](https://github.com/Lyinginbedmon/VariousOddities/wiki/Templates)
 * [Phylacteries](https://github.com/Lyinginbedmon/VariousOddities/wiki/Phylacteries)
 * [Status Effects](https://github.com/Lyinginbedmon/VariousOddities/wiki/Status-Effects)
 
